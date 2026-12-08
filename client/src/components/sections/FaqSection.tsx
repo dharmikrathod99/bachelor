@@ -2,24 +2,22 @@
 
 import { useState } from 'react'
 import { ChevronDown } from 'lucide-react'
+import { IndustrySectionHeader } from '@/components/ui/IndustryStylePrimitives'
 import { siteConfig } from '@/content/site'
 
 export default function FaqSection() {
   const [openIndex, setOpenIndex] = useState<number | null>(0)
 
   return (
-    <section id="faq" className="relative z-10 -mt-8 rounded-t-[36px] bg-[#F1F1F1] pb-24 pt-16 sm:rounded-t-[48px] sm:pb-32 sm:pt-28">
-      <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-        <div className="text-center">
-          <p className="text-xs font-extrabold uppercase tracking-[0.18em] text-[#1A3548]/70">
-            FREQUENTLY ASKED QUESTIONS
-          </p>
-          <h2 className="mt-2 font-heading text-3xl font-extrabold tracking-tight text-[#1A3548] sm:text-4xl">
-            Clear Answers Before We Start
-          </h2>
-        </div>
+    <section id="faq" className="relative z-40 -mt-10 rounded-t-[40px] bg-white pb-24 pt-16 text-[#0F2230] shadow-[0_-18px_45px_rgba(5,7,15,0.08)] sm:rounded-t-[56px] sm:pb-28 sm:pt-20">
+      <div className="mx-auto max-w-7xl px-5 sm:px-8">
+        <IndustrySectionHeader
+          eyebrowTitle="Frequently Asked Questions"
+          headline="Clear Answers Before We Start"
+          subtitle="Everything you need to know about timelines, deliverables, and how we measure enquiry growth."
+        />
 
-        <div className="mt-12 space-y-3">
+        <div className="mt-10 space-y-3">
           {siteConfig.faqs.map((faq, idx) => {
             const isOpen = openIndex === idx
             const panelId = `faq-panel-${idx}`

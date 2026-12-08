@@ -1,10 +1,10 @@
 import HeroSection from '@/components/sections/HeroSection'
 import TrustMarquee from '@/components/sections/TrustMarquee'
 import WorkedWithSection from '@/components/sections/WorkedWithSection'
-import StatsSection from '@/components/sections/StatsSection'
+import GrowthImpactSection from '@/components/sections/GrowthImpactSection'
+import PlatformTrustSection from '@/components/sections/PlatformTrustSection'
 import ServicesBento from '@/components/sections/ServicesBento'
-import FrameworkSection from '@/components/sections/FrameworkSection'
-import CaseResultsSection from '@/components/sections/CaseResultsSection'
+import OurWorkSection from '@/components/sections/OurWorkSection'
 import WhyWorkWithMeSection from '@/components/sections/WhyWorkWithMeSection'
 import CustomerJourney from '@/components/sections/CustomerJourney'
 import AboutSection from '@/components/sections/AboutSection'
@@ -15,17 +15,18 @@ import IndustryFaqSection from '@/components/sections/IndustryFaqSection'
 import FaqSection from '@/components/sections/FaqSection'
 import IndustriesSection from '@/components/sections/IndustriesSection'
 import ContactSection from '@/components/sections/ContactSection'
+import FreddyAssistant from '@/components/layout/FreddyAssistant'
 
 export default function HomePage() {
   return (
     <>
       <HeroSection />
+      <ServicesBento />
+      <OurWorkSection />
+      <PlatformTrustSection />
       <TrustMarquee />
       <WorkedWithSection />
-      <StatsSection />
-      <ServicesBento />
-      <FrameworkSection />
-      <CaseResultsSection />
+      <GrowthImpactSection />
       <WhyWorkWithMeSection />
       <CustomerJourney />
       <AboutSection />
@@ -36,6 +37,7 @@ export default function HomePage() {
       <FaqSection />
       <IndustriesSection />
       <ContactSection />
+      <FreddyAssistant />
     </>
   )
 }

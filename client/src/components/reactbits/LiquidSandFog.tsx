@@ -370,7 +370,8 @@ export default function LiquidSandFog() {
     const pointer = { x: 0.5, y: 0.5, moved: false }
     let colorToggle = 0
 
-    const onPointerMove = (e: PointerEvent) => {
+    const onPointerMove = (e: PointerEvent | MouseEvent) => {
+      if (e.clientY < 76) return
       const parent = canvas.parentElement
       if (!parent) return
       const rect = parent.getBoundingClientRect()
@@ -500,6 +501,12 @@ export default function LiquidSandFog() {
       ref={canvasRef}
       aria-hidden="true"
       className="pointer-events-none absolute inset-0 z-[1] h-full w-full"
+      style={{
+        WebkitMaskImage:
+          'linear-gradient(to bottom, transparent 0px, transparent 68px, black 140px)',
+        maskImage:
+          'linear-gradient(to bottom, transparent 0px, transparent 68px, black 140px)',
+      }}
     />
   )
 }

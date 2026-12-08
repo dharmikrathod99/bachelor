@@ -1,0 +1,66 @@
+{
+  "clips": [],
+  "states": [],
+  "faces": [
+    {
+      "name": "Star",
+      "blinks": true,
+      "smile": 0.3,
+      "eyes": {
+        "left": [
+          {
+            "d": "M50 10L61 38L92 39L68 58L76 88L50 71L24 88L32 58L8 39L39 38Z",
+            "stroke": { "width": 9, "join": "round" }
+          }
+        ]
+      }
+    },
+    {
+      "name": "wink",
+      "blinks": false,
+      "smile": 0.6,
+      "eyes": {
+        "left": [
+          {
+            "d": "M50 26.5V73.5",
+            "fill": false,
+            "stroke": { "width": 43, "cap": "round" }
+          }
+        ],
+        "right": [
+          {
+            "d": "M26 58Q50 34 74 58",
+            "fill": false,
+            "stroke": { "width": 12, "cap": "round" }
+          }
+        ]
+      }
+    },
+    {
+      "name": "ring",
+      "eyes": {
+        "left": [
+          {
+            "d": "M22 50A28 28 0 1 0 78 50A28 28 0 1 0 22 50Z",
+            "fill": false,
+            "stroke": { "width": 13 }
+          }
+        ]
+      }
+    },
+    {
+      "name": "knocked-out",
+      "blinks": false,
+      "smile": -0.3,
+      "eyes": {
+        "left": [
+          {
+            "d": "M28 28L72 72M72 28L28 72",
+            "fill": false,
+            "stroke": { "width": 14, "cap": "round" }
+          }
+        ]
+      }
+    }
+  ]
+}

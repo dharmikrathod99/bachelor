@@ -6,6 +6,7 @@ import { ArrowRight, CheckCircle2, FileSearch, Mail, MessageCircle, Send } from 
 import { Effect } from '@animate-ui/react/primitives/effects/effect'
 import { Magnetic } from '@animate-ui/react/primitives/effects/magnetic'
 import { Shine } from '@animate-ui/react/primitives/effects/shine'
+import { IndustrySectionHeader } from '@/components/ui/IndustryStylePrimitives'
 import { siteConfig } from '@/content/site'
 
 export default function ContactSection() {
@@ -61,17 +62,14 @@ export default function ContactSection() {
   }
 
   return (
-    <section id="contact" className="relative z-10 -mt-8 rounded-t-[36px] bg-[#F1F1F1] pb-28 pt-16 text-[#1A3548] sm:rounded-t-[48px] sm:pb-36 sm:pt-24">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+    <section id="contact" className="relative z-40 -mt-10 rounded-t-[40px] bg-white pb-28 pt-16 text-[#0F2230] shadow-[0_-18px_45px_rgba(5,7,15,0.08)] sm:rounded-t-[56px] sm:pb-36 sm:pt-20">
+      <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <Effect inView inViewOnce fade slide={{ direction: 'up', offset: 16 }}>
-          <div className="mx-auto max-w-2xl text-center">
-            <h2 className="font-heading text-2xl font-extrabold tracking-tight text-[#1A3548] sm:text-4xl">
-              {siteConfig.contact.title}
-            </h2>
-            <p className="mt-3 text-sm text-[#1A3548]/75 sm:text-base">
-              {siteConfig.contact.subtitle}
-            </p>
-          </div>
+          <IndustrySectionHeader
+            eyebrowTitle="Contact"
+            headline={siteConfig.contact.title}
+            subtitle={siteConfig.contact.subtitle}
+          />
         </Effect>
 
         <div className="mt-12 grid grid-cols-1 gap-8 lg:grid-cols-12">

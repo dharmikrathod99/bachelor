@@ -4,24 +4,25 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { ArrowRight } from 'lucide-react'
 import { Effect } from '@animate-ui/react/primitives/effects/effect'
+import {
+  CornerBracketCard,
+  IndustrySectionHeader,
+} from '@/components/ui/IndustryStylePrimitives'
 import { siteConfig } from '@/content/site'
 
 export default function InsightsSection() {
   return (
-    <section className="relative z-10 -mt-8 rounded-t-[36px] bg-white pb-24 pt-16 sm:rounded-t-[48px] sm:pb-32 sm:pt-24">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <section className="relative z-40 -mt-10 rounded-t-[40px] bg-white pb-24 pt-16 text-[#0F2230] shadow-[0_-18px_45px_rgba(5,7,15,0.08)] sm:rounded-t-[56px] sm:pb-28 sm:pt-20">
+      <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <Effect inView inViewOnce fade slide={{ direction: 'up', offset: 16 }}>
-          <div className="mx-auto max-w-2xl text-center">
-            <h2 className="font-heading text-2xl font-extrabold tracking-tight text-[#1A3548] sm:text-4xl">
-              {siteConfig.insights.title}
-            </h2>
-            <p className="mt-3 text-sm text-[#1A3548]/75 sm:text-base">
-              {siteConfig.insights.subtitle}
-            </p>
-          </div>
+          <IndustrySectionHeader
+            eyebrowTitle="Insights & Guides"
+            headline={siteConfig.insights.title}
+            subtitle={siteConfig.insights.subtitle}
+          />
         </Effect>
 
-        <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-3">
+        <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-3">
           {siteConfig.insights.posts.map((post, idx) => (
             <Effect
               key={post.title}
@@ -31,7 +32,7 @@ export default function InsightsSection() {
               slide={{ direction: 'up', offset: 18 }}
               delay={idx * 0.08}
             >
-              <article className="flex h-full flex-col justify-between overflow-hidden rounded-2xl border border-[#1A3548]/10 bg-[#F1F1F1]/50 shadow-sm transition-shadow hover:shadow-md">
+              <CornerBracketCard className="flex h-full flex-col justify-between !p-0">
                 <div>
                   <div className="relative h-44 w-full overflow-hidden bg-[#1A3548]">
                     <Image
@@ -65,7 +66,7 @@ export default function InsightsSection() {
                     <ArrowRight className="h-3.5 w-3.5" />
                   </Link>
                 </div>
-              </article>
+              </CornerBracketCard>
             </Effect>
           ))}
         </div>

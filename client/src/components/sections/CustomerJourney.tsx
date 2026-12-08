@@ -3,7 +3,8 @@
 import { useEffect, useRef, useState } from 'react'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
-import { CheckCircle2, Globe, MapPin, MessageSquarePlus, Search, ShieldCheck, UserCheck } from 'lucide-react'
+import { CheckCircle2, Globe, MapPin, MessageSquarePlus, Search, ShieldCheck } from 'lucide-react'
+import { IndustrySectionHeader } from '@/components/ui/IndustryStylePrimitives'
 import { siteConfig } from '@/content/site'
 
 gsap.registerPlugin(ScrollTrigger)
@@ -27,9 +28,9 @@ export default function CustomerJourney() {
     const ctx = gsap.context(() => {
       ScrollTrigger.create({
         trigger: sectionRef.current,
-        start: 'top 68%',
-        end: 'bottom 60%',
-        scrub: 0.4,
+        start: 'top 72%',
+        end: 'bottom 75%',
+        scrub: 0.35,
         onUpdate: (self) => {
           const p = self.progress
           if (lineFillRef.current) {
@@ -40,7 +41,7 @@ export default function CustomerJourney() {
             Math.floor(p * siteConfig.journey.nodes.length)
           )
           setActiveIndex(idx)
-          setShowToast(p > 0.78)
+          setShowToast(p > 0.72)
         },
       })
     }, sectionRef)
@@ -52,31 +53,25 @@ export default function CustomerJourney() {
     <section
       ref={sectionRef}
       id="customer-journey"
-      className="relative z-10 -mt-8 rounded-t-[36px] bg-[#F1F1F1] pb-24 pt-16 text-[#1A3548] sm:rounded-t-[48px] sm:pb-32 sm:pt-24"
+      className="relative z-40 -mt-10 rounded-t-[40px] bg-white pb-24 pt-16 text-[#0F2230] shadow-[0_-18px_45px_rgba(5,7,15,0.08)] sm:rounded-t-[56px] sm:pb-28 sm:pt-20"
     >
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-2xl text-center">
-          <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-[#1A3548]/12 bg-white px-4 py-1.5 text-xs font-bold text-[#1A3548] shadow-sm">
-            <UserCheck className="h-3.5 w-3.5 text-[#1A3548]" />
-            <span>Follow a Real Buyer&apos;s Decision Journey</span>
-          </div>
-          <h2 className="font-heading text-2xl font-extrabold tracking-tight text-[#1A3548] sm:text-4xl">
-            {siteConfig.journey.title}
-          </h2>
-          <p className="mt-3 text-sm text-[#1A3548]/75 sm:text-base">
-            {siteConfig.journey.subtitle}
-          </p>
-        </div>
+      <div className="mx-auto max-w-7xl px-5 sm:px-8">
+        <IndustrySectionHeader
+          eyebrowTitle="Customer Journey"
+          headline={siteConfig.journey.title}
+          subtitle={siteConfig.journey.subtitle}
+        />
 
         {/* 5-Node Animated Path */}
         <div className="relative mt-12">
+          {/* Connector track aligned to the exact vertical center of the 56px icon (p-6 = 24px + 28px = 52px) */}
           <div
             aria-hidden="true"
-            className="absolute left-10 right-10 top-7 hidden h-1 overflow-hidden rounded-full bg-[#1A3548]/15 lg:block"
+            className="pointer-events-none absolute left-[10%] right-[10%] top-[51px] z-0 hidden h-[3px] overflow-hidden rounded-full bg-[#E2E8F0] lg:block"
           >
             <div
               ref={lineFillRef}
-              className="h-full w-full origin-left bg-[#91C63A] transition-transform duration-150"
+              className="h-full w-full origin-left rounded-full bg-[#91C63A] transition-transform duration-150"
               style={{ transform: 'scaleX(0)' }}
             />
           </div>
@@ -89,29 +84,33 @@ export default function CustomerJourney() {
               return (
                 <div
                   key={node.step}
-                  className={`relative flex flex-col items-center rounded-3xl border p-6 text-center transition-all duration-500 ${
+                  className={`relative z-10 flex h-full flex-col items-center rounded-3xl border bg-white p-6 text-center transition-all duration-500 ${
                     isLit
-                      ? 'border-[#91C63A] bg-white shadow-[0_14px_34px_rgba(145,198,58,0.18)]'
-                      : 'border-[#1A3548]/10 bg-white/75 opacity-75'
+                      ? 'border-[#91C63A] shadow-[0_14px_34px_rgba(145,198,58,0.16)]'
+                      : 'border-[#E2E8F0] shadow-[0_4px_16px_rgba(15,34,48,0.04)]'
                   }`}
                 >
                   <span
-                    className={`relative z-10 flex h-14 w-14 items-center justify-center rounded-2xl transition-colors duration-500 ${
+                    className={`relative z-10 flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl transition-colors duration-500 ${
                       isLit
-                        ? 'bg-[#91C63A] text-[#0F2230]'
-                        : 'bg-[#1A3548]/10 text-[#1A3548]/60'
+                        ? 'bg-[#91C63A] text-[#0F2230] shadow-[0_6px_16px_rgba(145,198,58,0.3)]'
+                        : 'bg-[#F1F5F9] text-[#64748B]'
                     }`}
                   >
                     <Icon className="h-5 w-5" />
                   </span>
 
-                  <span className="mt-4 text-[11px] font-extrabold uppercase tracking-widest text-[#1A3548]/60">
+                  <span
+                    className={`mt-4 text-[11px] font-extrabold uppercase tracking-widest transition-colors duration-300 ${
+                      isLit ? 'text-[#6B9922]' : 'text-[#64748B]'
+                    }`}
+                  >
                     Step {node.step}
                   </span>
-                  <h3 className="mt-1 font-heading text-base font-bold text-[#1A3548]">
+                  <h3 className="mt-1.5 font-heading text-[15px] font-bold leading-snug text-[#1A3548]">
                     {node.title}
                   </h3>
-                  <p className="mt-1.5 text-xs leading-relaxed text-[#1A3548]/75">
+                  <p className="mt-2 text-xs leading-relaxed text-[#475569]">
                     {node.description}
                   </p>
                 </div>

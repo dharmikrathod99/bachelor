@@ -2,21 +2,22 @@
 
 import { useState } from 'react'
 import { ChevronDown } from 'lucide-react'
+import { IndustrySectionHeader } from '@/components/ui/IndustryStylePrimitives'
 import { siteConfig } from '@/content/site'
 
 export default function IndustryFaqSection() {
   const [openIndex, setOpenIndex] = useState<number | null>(null)
 
   return (
-    <section className="relative z-10 -mt-8 rounded-t-[36px] bg-white pb-24 pt-16 sm:rounded-t-[48px] sm:pb-28 sm:pt-20">
-      <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-        <div className="text-center">
-          <h2 className="font-heading text-2xl font-extrabold tracking-tight text-[#1A3548] sm:text-3xl">
-            Industry-Specific Questions
-          </h2>
-        </div>
+    <section className="relative z-40 -mt-10 rounded-t-[40px] bg-white pb-24 pt-16 text-[#0F2230] shadow-[0_-18px_45px_rgba(5,7,15,0.08)] sm:rounded-t-[56px] sm:pb-28 sm:pt-20">
+      <div className="mx-auto max-w-7xl px-5 sm:px-8">
+        <IndustrySectionHeader
+          eyebrowTitle="Industry Questions"
+          headline="Industry-Specific Questions"
+          subtitle="Focused answers for healthcare clinics, legal practices, CA firms, contractors, and B2B exporters."
+        />
 
-        <div className="mt-8 space-y-2.5">
+        <div className="mt-10 space-y-3">
           {siteConfig.industryFaqs.map((faq, idx) => {
             const isOpen = openIndex === idx
             const panelId = `ind-faq-panel-${idx}`

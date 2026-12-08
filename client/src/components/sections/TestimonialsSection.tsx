@@ -3,6 +3,10 @@
 import { useState } from 'react'
 import { Quote, Star } from 'lucide-react'
 import { Effect } from '@animate-ui/react/primitives/effects/effect'
+import {
+  CornerBracketCard,
+  IndustrySectionHeader,
+} from '@/components/ui/IndustryStylePrimitives'
 import { siteConfig } from '@/content/site'
 
 function getInitials(name: string) {
@@ -25,18 +29,25 @@ export default function TestimonialsSection() {
   ]
 
   return (
-    <section id="testimonials" className="relative z-10 -mt-8 rounded-t-[36px] bg-[#F1F1F1] pb-24 pt-16 sm:rounded-t-[48px] sm:pb-32 sm:pt-24">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="text-center">
-          <h2 className="font-heading text-2xl font-extrabold tracking-tight text-[#1A3548] sm:text-4xl">
-            What Clients Say
-          </h2>
-          <p className="mt-2 text-sm text-[#1A3548]/75 sm:text-base">
-            Real feedback from business owners who wanted honest work and measurable calls.
-          </p>
-        </div>
+    <section
+      id="testimonials"
+      className="relative z-40 -mt-10 rounded-t-[40px] bg-[#060912] pb-24 pt-16 text-white shadow-[0_-18px_45px_rgba(5,7,15,0.28)] sm:rounded-t-[56px] sm:pb-28 sm:pt-20"
+      style={{
+        background: `
+          radial-gradient(ellipse 65% 40% at 50% 0%, rgba(145, 198, 58, 0.08), transparent 70%),
+          linear-gradient(180deg, #090E1A 0%, #05070E 100%)
+        `,
+      }}
+    >
+      <div className="mx-auto max-w-7xl px-5 sm:px-8">
+        <IndustrySectionHeader
+          eyebrowTitle="Client Reviews"
+          headline="What Clients Say"
+          subtitle="Real feedback from business owners who wanted honest work and measurable calls."
+          dark
+        />
 
-        <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-3">
+        <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-3">
           {visibleItems.map((item, idx) => (
             <Effect
               key={`${page}-${item.name}`}
@@ -44,7 +55,7 @@ export default function TestimonialsSection() {
               slide={{ direction: 'up', offset: 14 }}
               delay={idx * 0.06}
             >
-              <blockquote className="flex h-full flex-col justify-between rounded-3xl border border-[#1A3548]/10 bg-white p-7 shadow-[0_10px_30px_rgba(15,34,48,0.06)]">
+              <CornerBracketCard dark className="flex h-full flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between">
                     <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#91C63A] text-[#0F2230]">
@@ -57,21 +68,21 @@ export default function TestimonialsSection() {
                     </div>
                   </div>
 
-                  <p className="mt-4 text-sm leading-relaxed text-[#1A3548]/85">
+                  <p className="mt-4 text-sm leading-relaxed text-white/80">
                     &ldquo;{item.quote}&rdquo;
                   </p>
                 </div>
 
-                <footer className="mt-6 flex items-center gap-3 border-t border-[#1A3548]/10 pt-4">
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#1A3548] font-heading text-xs font-extrabold text-[#91C63A]">
+                <footer className="mt-6 flex items-center gap-3 border-t border-white/10 pt-4">
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#91C63A]/15 font-heading text-xs font-extrabold text-[#91C63A] ring-1 ring-[#91C63A]/30">
                     {getInitials(item.name)}
                   </span>
                   <div>
-                    <p className="font-heading text-sm font-bold text-[#1A3548]">{item.name}</p>
-                    <p className="text-xs text-[#1A3548]/65">{item.role}</p>
+                    <p className="font-heading text-sm font-bold text-white">{item.name}</p>
+                    <p className="text-xs text-white/60">{item.role}</p>
                   </div>
                 </footer>
-              </blockquote>
+              </CornerBracketCard>
             </Effect>
           ))}
         </div>
@@ -86,7 +97,7 @@ export default function TestimonialsSection() {
               aria-current={i === page ? 'true' : undefined}
               onClick={() => setPage(i)}
               className={`h-2.5 rounded-full transition-all duration-300 ${
-                i === page ? 'w-8 bg-[#91C63A]' : 'w-2.5 bg-[#1A3548]/25 hover:bg-[#1A3548]/50'
+                i === page ? 'w-8 bg-[#91C63A]' : 'w-2.5 bg-white/25 hover:bg-white/50'
               }`}
             />
           ))}

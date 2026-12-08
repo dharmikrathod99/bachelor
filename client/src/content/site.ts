@@ -29,7 +29,7 @@ export const siteConfig = {
       { label: 'Home', href: '/' },
       { label: 'About', href: '/about' },
       { label: 'Services', href: '/services', hasDropdown: true },
-      { label: 'Portfolio', href: 'https://portfolio.tarasaka.com/', external: true },
+      { label: 'Fit Studio', href: '/digital-growth-studio' },
       { label: 'Blog', href: '/blog' },
       { label: 'Contact', href: '/contact' },
     ] as readonly NavLinkItem[],
@@ -318,9 +318,19 @@ export const siteConfig = {
   about: {
     eyebrow: 'ABOUT RANU PATEL',
     title: 'About Ranu Patel',
-    bio: 'With over 16 years of hands-on experience across 1,000+ web and SEO projects, I help service businesses in Ahmedabad, across India, and internationally become easier to find, easier to trust, and easier to choose. Instead of vanity traffic metrics, every website strategy, Local SEO build, and Google Business Profile optimisation is focused on qualified calls, form leads, and measurable business growth.',
+    bio: 'For over 16 years, I’ve worked with businesses to improve how they are discovered, understood, and chosen online.',
     secondaryBio:
-      'As a WordCamp Contributor, GA4 Certified practitioner, and Google Business Profile specialist, I bridge technical implementation with practical business communication—so prospects immediately understand why they should choose you.',
+      'My work combines website strategy, Local SEO, Google Business Profile optimisation, WordPress development, conversion optimisation, and emerging AI search practices to help businesses build stronger digital foundations.',
+    paragraphs: [
+      'For over 16 years, I’ve worked with businesses to improve how they are discovered, understood, and chosen online.',
+      'My work combines website strategy, Local SEO, Google Business Profile optimisation, WordPress development, conversion optimisation, and emerging AI search practices to help businesses build stronger digital foundations.',
+      'Rather than focusing only on rankings, I believe successful digital strategies begin with understanding customer behaviour.',
+      'When people search online, they aren’t simply looking for keywords—they’re looking for businesses they can trust.',
+      'That is why my approach combines clear website messaging, helpful content, Local SEO, Google Business Profile optimisation, and user experience to support long-term business growth.',
+      'Today I continue researching search behaviour, Google updates, AI-powered search experiences, and website strategy so I can provide practical recommendations based on observation rather than assumptions.',
+      'Whether you’re a consultant, doctor, lawyer, CA firm, manufacturer, or local business, my goal is simple:',
+      'Help your business become easier to find, easier to trust, and easier to choose.',
+    ],
     expertiseTags: [
       'Local SEO Architecture',
       'Google Business Profile',
@@ -332,7 +342,7 @@ export const siteConfig = {
       'Remote Global Consulting',
       'Call & Lead Tracking',
     ],
-    image: '/images/founder.png',
+    image: '/images/ranu-patel-owner.jpg',
     imageAlt: 'Ranu Patel — Local SEO, Website Strategy & Google Business Profile Expert',
   },
   researchFocus: {
@@ -350,7 +360,7 @@ export const siteConfig = {
         title: 'How to Structure GBP Categories & Services for More Local Calls',
         excerpt:
           'Most service businesses pick one generic category and leave high-intent local searches on the table.',
-        image: '/images/founder.png',
+        image: '/images/ranu-patel-owner.jpg',
       },
       {
         category: 'Website Strategy',
@@ -364,7 +374,7 @@ export const siteConfig = {
         title: 'Preparing Your Local Brand for ChatGPT, Gemini & Perplexity',
         excerpt:
           'How structured JSON-LD schema, entity consistency, and answer-first content help AI engines recommend you.',
-        image: '/images/founder.png',
+        image: '/images/ranu-patel-owner.jpg',
       },
     ],
   },

@@ -2,6 +2,7 @@
 
 import { useState } from 'react'
 import Link from 'next/link'
+import { usePathname } from 'next/navigation'
 import { MapPin, Mail, MessageCircle, ArrowUpRight, X } from 'lucide-react'
 import { siteConfig } from '@/content/site'
 import CircularText from '@/components/reactbits/CircularText'
@@ -9,10 +10,15 @@ import CircularText from '@/components/reactbits/CircularText'
 type LegalType = 'privacy' | 'terms' | 'refund' | null
 
 export default function Footer() {
+  const pathname = usePathname()
   const [legalModal, setLegalModal] = useState<LegalType>(null)
 
+  if (pathname === '/digital-growth-studio') {
+    return null
+  }
+
   return (
-    <footer className="relative z-20 -mt-10 rounded-t-[40px] bg-[#0F2230] text-[#F1F1F1] shadow-[0_-20px_50px_rgba(15,34,48,0.16)] sm:rounded-t-[56px]">
+    <footer className="relative z-[45] -mt-10 rounded-t-[40px] bg-[#0F2230] text-[#F1F1F1] shadow-[0_-20px_50px_rgba(15,34,48,0.16)] sm:rounded-t-[56px]">
       <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12">
           {/* Brand & Badge */}

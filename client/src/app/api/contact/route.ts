@@ -39,17 +39,36 @@ export async function POST(request: Request) {
       )
     }
 
-    // TODO: Connect to Resend, Nodemailer, or CRM webhook (e.g. HubSpot / Airtable)
-    console.info('[Contact Lead]', {
-      name,
-      email,
-      phone: body.phone || '',
-      website: body.website || '',
-      city,
-      serviceType: body.serviceType || '',
-      message: body.message || '',
-      receivedAt: new Date().toISOString(),
-    })
+    // Forward lead to private backend server (MongoDB)
+    const serverUrl = process.env.SERVER_URL || 'http://localhost:5000'
+    const internalKey = process.env.INTERNAL_INGEST_KEY || ''
+    if (internalKey) {
+      const backendRes = await fetch(`${serverUrl}/api/internal/enquiry`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'x-internal-key': internalKey,
+        },
+        body: JSON.stringify({
+          name,
+          email,
+          phone: (body.phone || '').trim(),
+          website: (body.website || '').trim(),
+          city,
+          serviceType: (body.serviceType || 'General Inquiry').trim(),
+          message: (body.message || '').trim(),
+          source: body.serviceType === 'AI Chatbot Enquiry' ? 'chatbot' : 'contact-form',
+        }),
+      })
+
+      if (!backendRes.ok) {
+        const errData = (await backendRes.json().catch(() => ({}))) as { error?: string }
+        return NextResponse.json(
+          { ok: false, error: errData.error || 'Failed to save your enquiry.' },
+          { status: 502 }
+        )
+      }
+    }
 
     return NextResponse.json({ ok: true })
   } catch {
