@@ -1,6 +1,7 @@
 'use client'
 
 import { useCallback, useEffect, useRef, useState } from 'react'
+import NextImage from 'next/image'
 import Link from 'next/link'
 import './BuntoRingSection.css'
 
@@ -730,11 +731,12 @@ export default function BuntoRingSection() {
               }}
               className="bunto-art"
             >
-              <img
+              <NextImage
                 src={service.image}
                 alt={service.title}
-                loading="eager"
-                decoding="async"
+                width={420}
+                height={420}
+                priority
                 draggable={false}
                 style={{ width: '78%', height: '78%', objectFit: 'contain' }}
               />
