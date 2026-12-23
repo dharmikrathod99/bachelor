@@ -1,3 +1,4 @@
+import PagePreloader from '@/components/layout/PagePreloader'
 import HeroSection from '@/components/sections/HeroSection'
 import ServicesBento from '@/components/sections/ServicesBento'
 import CaseResultsSection from '@/components/sections/CaseResultsSection'
@@ -16,6 +17,7 @@ import ContactSection from '@/components/sections/ContactSection'
 export default function HomePage() {
   return (
     <>
+      <PagePreloader />
       <HeroSection />
       <ServicesBento />
       <CaseResultsSection />
