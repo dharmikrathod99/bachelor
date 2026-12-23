@@ -3,22 +3,22 @@ import ContactSection from '@/components/sections/ContactSection'
 import FaqSection from '@/components/sections/FaqSection'
 
 export const metadata: Metadata = {
-  title: 'Contact & Free Strategy Audit',
+  title: 'Contact Bachelor',
   description:
-    'Book a free 30-minute strategy audit or request a free website & Local SEO report from Ranu Patel Web Expert.',
+    'Get in touch with Bachelor for full-stack React, Next.js, Node.js, and MongoDB projects or full-time developer opportunities. Replies within 24 hours.',
   alternates: { canonical: '/contact' },
 }
 
 export default function ContactPage() {
   return (
     <>
-      <section className="bg-[#0F2230] pb-8 pt-36 text-[#F1F1F1]">
+      <section className="bg-[#F5E6D9] border-b border-[#E6D9D2] pb-8 pt-36 text-[#3E3A3C]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <p className="text-xs font-extrabold uppercase tracking-[0.18em] text-[#91C63A]">
-            CONTACT RANU PATEL
+          <p className="text-xs font-extrabold uppercase tracking-[0.18em] text-[#3E3A3C]">
+            CONTACT BACHELOR
           </p>
           <h1 className="mt-3 max-w-3xl font-heading text-4xl font-extrabold tracking-tight sm:text-5xl">
-            Get Your Free Website &amp; Local SEO Report
+            Let&apos;s Build Something Great Together
           </h1>
         </div>
       </section>

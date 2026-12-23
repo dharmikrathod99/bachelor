@@ -1,43 +1,35 @@
 import HeroSection from '@/components/sections/HeroSection'
-import TrustMarquee from '@/components/sections/TrustMarquee'
-import WorkedWithSection from '@/components/sections/WorkedWithSection'
-import GrowthImpactSection from '@/components/sections/GrowthImpactSection'
-import PlatformTrustSection from '@/components/sections/PlatformTrustSection'
 import ServicesBento from '@/components/sections/ServicesBento'
-import OurWorkSection from '@/components/sections/OurWorkSection'
+import CaseResultsSection from '@/components/sections/CaseResultsSection'
+import TrustMarquee from '@/components/sections/TrustMarquee'
+import StatsSection from '@/components/sections/StatsSection'
+import FrameworkSection from '@/components/sections/FrameworkSection'
 import WhyWorkWithMeSection from '@/components/sections/WhyWorkWithMeSection'
-import CustomerJourney from '@/components/sections/CustomerJourney'
+import WorkedWithSection from '@/components/sections/WorkedWithSection'
 import AboutSection from '@/components/sections/AboutSection'
-import ResearchExpertiseSection from '@/components/sections/ResearchExpertiseSection'
-import InsightsSection from '@/components/sections/InsightsSection'
 import TestimonialsSection from '@/components/sections/TestimonialsSection'
-import IndustryFaqSection from '@/components/sections/IndustryFaqSection'
-import FaqSection from '@/components/sections/FaqSection'
 import IndustriesSection from '@/components/sections/IndustriesSection'
+import FaqSection from '@/components/sections/FaqSection'
+import InsightsSection from '@/components/sections/InsightsSection'
 import ContactSection from '@/components/sections/ContactSection'
-import FreddyAssistant from '@/components/layout/FreddyAssistant'
 
 export default function HomePage() {
   return (
     <>
       <HeroSection />
       <ServicesBento />
-      <OurWorkSection />
-      <PlatformTrustSection />
+      <CaseResultsSection />
       <TrustMarquee />
-      <WorkedWithSection />
-      <GrowthImpactSection />
+      <StatsSection />
+      <FrameworkSection />
       <WhyWorkWithMeSection />
-      <CustomerJourney />
+      <WorkedWithSection />
       <AboutSection />
-      <ResearchExpertiseSection />
-      <InsightsSection />
       <TestimonialsSection />
-      <IndustryFaqSection />
-      <FaqSection />
       <IndustriesSection />
+      <FaqSection />
+      <InsightsSection />
       <ContactSection />
-      <FreddyAssistant />
     </>
   )
 }

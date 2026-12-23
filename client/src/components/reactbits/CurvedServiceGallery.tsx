@@ -166,7 +166,7 @@ function drawCardCanvas(item: CurvedGalleryItem): HTMLCanvasElement {
     ctx.fillStyle = 'rgba(245,239,230,0.45)'
     roundRectPath(ctx, cx - 180, cy - 48, 175, 16, 6)
     ctx.fill()
-    ctx.fillStyle = '#91C63A'
+    ctx.fillStyle = '#2F6BFF'
     roundRectPath(ctx, cx - 180, cy + 12, 150, 46, 23)
     ctx.fill()
 
@@ -201,7 +201,7 @@ function drawCardCanvas(item: CurvedGalleryItem): HTMLCanvasElement {
     ctx.arc(cx, cy - 140, 44, 0, Math.PI * 2)
     ctx.fill()
 
-    ctx.fillStyle = '#0F2230'
+    ctx.fillStyle = '#09090B'
     ctx.font = '800 36px -apple-system, BlinkMacSystemFont, sans-serif'
     ctx.textAlign = 'center'
     ctx.fillText('AI', cx, cy - 138)
@@ -277,7 +277,7 @@ function drawCardCanvas(item: CurvedGalleryItem): HTMLCanvasElement {
       const bx = cx + i * 140
       roundRectPath(ctx, bx - 46, cy - 52, 92, 92, 12)
       ctx.stroke()
-      ctx.fillStyle = i === 1 ? '#91C63A' : '#FFFFFF'
+      ctx.fillStyle = i === 1 ? '#2F6BFF' : '#FFFFFF'
       ctx.beginPath()
       ctx.arc(bx, cy - 6, 16, 0, Math.PI * 2)
       ctx.fill()
@@ -351,11 +351,11 @@ function drawCardCanvas(item: CurvedGalleryItem): HTMLCanvasElement {
     roundRectPath(ctx, -116, -185, 232, 220, 18)
     ctx.fill()
 
-    ctx.fillStyle = '#91C63A'
+    ctx.fillStyle = '#2F6BFF'
     roundRectPath(ctx, -92, 85, 184, 52, 26)
     ctx.fill()
 
-    ctx.fillStyle = '#0F2230'
+    ctx.fillStyle = '#09090B'
     ctx.font = '800 24px -apple-system, BlinkMacSystemFont, sans-serif'
     ctx.textAlign = 'center'
     ctx.fillText('Convert Leads', 0, 112)

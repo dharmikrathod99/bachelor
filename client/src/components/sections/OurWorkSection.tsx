@@ -94,7 +94,7 @@ function WorkPhotoCard({ item, index }: { item: WorkItem; index: number }) {
         onMouseLeave={() => setHovered(false)}
         className="group block w-full"
       >
-        <div className="relative aspect-square w-full overflow-hidden rounded-[24px] bg-[#F3F5F7] shadow-[0_14px_38px_rgba(15,34,48,0.08)] ring-1 ring-[#1A3548]/8 transition-all duration-500 ease-out group-hover:-translate-y-1.5 group-hover:shadow-[0_24px_56px_rgba(15,34,48,0.16)] group-hover:ring-[#91C63A]/60">
+        <div className="relative aspect-square w-full overflow-hidden rounded-[24px] bg-[#F4F4F5] shadow-[0_14px_38px_rgba(9,9,11,0.08)] ring-1 ring-[#111111]/8 transition-all duration-500 ease-out group-hover:-translate-y-1.5 group-hover:shadow-[0_24px_56px_rgba(9,9,11,0.16)] group-hover:ring-[#2F6BFF]/60">
           {item.images.map((src, imgIdx) => {
             const isActive = imgIdx === activeImg
             return (
@@ -135,12 +135,12 @@ export default function OurWorkSection() {
   return (
     <section
       id="our-work"
-      className="relative z-30 -mt-10 overflow-hidden rounded-t-[40px] bg-white pb-28 pt-14 text-[#0F2230] shadow-[0_-20px_50px_rgba(5,7,15,0.28)] sm:rounded-t-[56px] sm:pb-36 sm:pt-16"
+      className="relative z-30 -mt-10 overflow-hidden rounded-t-[40px] bg-white pb-28 pt-14 text-[#09090B] shadow-[0_-20px_50px_rgba(5,7,15,0.28)] sm:rounded-t-[56px] sm:pb-36 sm:pt-16"
     >
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         {/* Centered Apple-style Header + Thin Divider Line */}
-        <div className="border-b border-[#1A3548]/10 pb-5 text-center">
-          <h2 className="font-apple text-2xl font-semibold tracking-[-0.03em] text-[#0F2230] sm:text-3xl">
+        <div className="border-b border-[#111111]/10 pb-5 text-center">
+          <h2 className="font-apple text-2xl font-semibold tracking-[-0.03em] text-[#09090B] sm:text-3xl">
             Our Work
           </h2>
         </div>

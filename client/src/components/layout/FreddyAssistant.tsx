@@ -80,8 +80,8 @@ function getReactionForTarget(target: HTMLElement): GuideReaction {
       state: 'happy',
       face: 'calm',
       gesture: 'nod',
-      title: 'About Ranu Patel',
-      message: '16+ years of web strategy, WordCamp talks, and GA4 & GBP expertise.',
+      title: 'About Bachelor',
+      message: 'Full-stack developer building fast apps with React, Next.js, Node.js & MongoDB.',
     }
   }
 
@@ -133,7 +133,7 @@ function getReactionForTarget(target: HTMLElement): GuideReaction {
     state: 'happy',
     face: 'happy',
     gesture: 'nod',
-    title: label ? label.slice(0, 26) : 'RP Web Expert',
+    title: label ? label.slice(0, 26) : 'Bachelor',
     message: 'Built to make your business easier to find, trust, and choose.',
   }
 }
@@ -148,7 +148,7 @@ function CloudBubble({
   flipTail: boolean
 }) {
   return (
-    <div className="relative w-[270px] select-none drop-shadow-[0_14px_30px_rgba(15,34,48,0.22)] sm:w-[295px]">
+    <div className="relative w-[270px] select-none drop-shadow-[0_14px_30px_rgba(9,9,11,0.22)] sm:w-[295px]">
       <svg
         viewBox="0 0 320 190"
         fill="none"
@@ -163,10 +163,10 @@ function CloudBubble({
       </svg>
 
       <div className="font-apple absolute inset-0 flex flex-col items-center justify-center px-10 pb-6 pt-3 text-center">
-        <span className="text-[11.5px] font-bold tracking-[-0.01em] text-[#0F2230]">
+        <span className="text-[11.5px] font-bold tracking-[-0.01em] text-[#09090B]">
           {title}
         </span>
-        <p className="mt-1 text-[11px] leading-[1.35] text-[#1A3548]/80">{message}</p>
+        <p className="mt-1 text-[11px] leading-[1.35] text-[#111111]/80">{message}</p>
       </div>
     </div>
   )

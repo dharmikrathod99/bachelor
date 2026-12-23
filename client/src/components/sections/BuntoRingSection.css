@@ -1,0 +1,643 @@
+:root {
+  --sheet: url("https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261113_115509_577e7e29-0e80-43e6-93ac-e6cf71972818.png&w=3200&q=85");
+}
+
+.bunto-hero {
+  --bg: #F9F2E9;
+  --ghost: #F5E6D9;
+  --ink: #3E3A3C;
+  --muted: #716D71;
+  --line: #E6D9D2;
+  --dot: #CFC6C2;
+  --n: calc(100vw / 1440);
+  --u: min(calc(100vw / 1440), calc(100vh / 900));
+
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  min-height: 620px;
+  overflow: hidden;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-bunto-inter), system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+}
+
+.bunto-hero .caps {
+  font-size: max(9px, calc(10.5 * var(--n)));
+  font-weight: 500;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  line-height: 1.62;
+  color: var(--ink);
+}
+
+/* Edge Chrome */
+.bunto-logo {
+  position: absolute;
+  left: calc(46 * var(--n));
+  top: calc(30 * var(--n));
+  z-index: 40;
+  font-size: max(22px, calc(30 * var(--n)));
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.bunto-logo sup {
+  font-size: 0.5em;
+  font-weight: 500;
+  vertical-align: 0.9em;
+  margin-left: 0.04em;
+}
+
+.bunto-tagline {
+  position: absolute;
+  left: 50%;
+  top: calc(26 * var(--n));
+  transform: translateX(-50%);
+  text-align: center;
+  white-space: nowrap;
+  z-index: 40;
+}
+
+.bunto-section-title {
+  margin: 0;
+  font-size: max(22px, calc(30 * var(--n)));
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  color: var(--ink);
+  text-transform: uppercase;
+}
+
+.bunto-section-sub {
+  margin-top: calc(6 * var(--n));
+  padding-left: 0.32em;
+}
+
+.bunto-nav {
+  position: absolute;
+  right: calc(39 * var(--n));
+  top: calc(32 * var(--n));
+  display: flex;
+  align-items: center;
+  gap: calc(16 * var(--n));
+  z-index: 40;
+}
+
+.bunto-menu-link {
+  font-size: max(9px, calc(9.5 * var(--n))) !important;
+  text-decoration: none;
+  color: var(--ink);
+}
+
+.bunto-bag-btn {
+  position: relative;
+  width: max(28px, calc(35 * var(--n)));
+  height: max(28px, calc(35 * var(--n)));
+  border-radius: 9999px;
+  border: 1px solid var(--line);
+  background: transparent;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink);
+  cursor: pointer;
+  transition: border-color 0.25s ease;
+}
+
+.bunto-bag-btn:hover {
+  border-color: var(--ink);
+}
+
+.bunto-bag-btn svg {
+  width: 42%;
+  height: 42%;
+}
+
+.bunto-bag-badge {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  min-width: 17px;
+  height: 17px;
+  padding: 0 5px;
+  border-radius: 9999px;
+  background: var(--ink);
+  color: var(--bg);
+  font-size: 9.5px;
+  font-weight: 600;
+  line-height: 17px;
+  text-align: center;
+  transform: scale(0);
+  opacity: 0;
+  transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.25s ease;
+}
+
+.bunto-bag-badge.is-visible {
+  transform: scale(1);
+  opacity: 1;
+}
+
+.bunto-left-label {
+  position: absolute;
+  left: calc(46 * var(--n));
+  top: calc(131 * var(--n));
+  z-index: 40;
+}
+
+.bunto-right-label {
+  position: absolute;
+  right: calc(38 * var(--n));
+  top: calc(132 * var(--n));
+  text-align: right;
+  z-index: 40;
+}
+
+.bunto-vert-wrap {
+  position: absolute;
+  left: calc(26 * var(--n));
+  top: calc(447 * var(--n));
+  width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: translateY(-50%) rotate(-90deg);
+  white-space: nowrap;
+  z-index: 40;
+}
+
+.bunto-vert-label {
+  font-size: max(8px, calc(9 * var(--n))) !important;
+}
+
+.bunto-index {
+  position: absolute;
+  left: calc(46 * var(--n));
+  bottom: calc(52 * var(--n));
+  display: flex;
+  align-items: center;
+  z-index: 40;
+}
+
+.bunto-index-num-box {
+  height: 1em;
+  overflow: hidden;
+  font-size: max(30px, calc(50 * var(--n)));
+  font-weight: 200;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+
+.bunto-index-num {
+  display: block;
+  transform: translateY(0);
+}
+
+.bunto-index-bar {
+  width: 1px;
+  height: calc(28 * var(--n));
+  background: var(--ink);
+  opacity: 0.45;
+  margin: 0 calc(20 * var(--n));
+}
+
+.bunto-index-labels {
+  position: relative;
+  min-width: 16em;
+  font-size: max(8px, calc(9.5 * var(--n)));
+}
+
+.bunto-index-label {
+  display: block;
+  font-size: max(8px, calc(9.5 * var(--n))) !important;
+  transition: opacity 0.45s ease, transform 0.45s ease;
+}
+
+.bunto-index-label.is-choose {
+  position: absolute;
+  left: 0;
+  top: 0;
+  opacity: 0;
+  transform: translateY(8px);
+}
+
+.bunto-hero.detail .bunto-index-label.is-collection {
+  opacity: 0;
+  transform: translateY(-8px);
+}
+
+.bunto-hero.detail .bunto-index-label.is-choose {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.bunto-scroll-hint {
+  position: absolute;
+  left: 50%;
+  bottom: calc(59 * var(--n));
+  transform: translateX(-50%);
+  display: inline-flex;
+  align-items: center;
+  gap: calc(14 * var(--n));
+  z-index: 40;
+}
+
+.bunto-scroll-arrow {
+  width: max(8px, calc(11 * var(--n)));
+  height: auto;
+  color: var(--ink);
+}
+
+.bunto-scroll-text {
+  font-size: max(8px, calc(9.5 * var(--n))) !important;
+}
+
+/* Stage */
+.bunto-stage {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: calc(1440 * var(--u));
+  height: calc(900 * var(--u));
+  transform: translate(-50%, -50%);
+  touch-action: pan-y;
+  cursor: grab;
+  z-index: 10;
+}
+
+.bunto-stage.dragging {
+  cursor: grabbing;
+}
+
+.bunto-ghost {
+  position: absolute;
+  left: 0;
+  top: calc(109 * var(--u));
+  width: 100%;
+  text-align: center;
+  font-size: calc(295 * var(--u));
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  color: var(--ghost);
+  pointer-events: none;
+  user-select: none;
+}
+
+.bunto-shadow {
+  position: absolute;
+  left: calc(370 * var(--u));
+  top: calc(690 * var(--u));
+  width: calc(700 * var(--u));
+  height: calc(48 * var(--u));
+  border-radius: 9999px;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(120, 96, 86, 0.16) 0%,
+    rgba(120, 96, 86, 0.07) 55%,
+    transparent 100%
+  );
+  filter: blur(calc(3 * var(--u)));
+  pointer-events: none;
+}
+
+.bunto-dots {
+  position: absolute;
+  left: 50%;
+  top: calc(752 * var(--u));
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  gap: calc(21 * var(--u));
+  pointer-events: none;
+  z-index: 20;
+}
+
+.bunto-dot {
+  width: max(6px, calc(9 * var(--u)));
+  height: max(6px, calc(9 * var(--u)));
+  border-radius: 9999px;
+  background: var(--dot);
+  transition: background-color 0.5s ease;
+}
+
+.bunto-dot.is-active {
+  background: var(--ink);
+}
+
+/* Garment items */
+.bunto-item {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: calc(510 * var(--u));
+  height: calc(510 * var(--u));
+  margin-left: calc(-255 * var(--u));
+  margin-top: calc(-255 * var(--u));
+  transform-origin: center center;
+  cursor: pointer;
+  outline: none;
+}
+
+.bunto-art,
+.bunto-art2,
+.bunto-fly {
+  position: absolute;
+  inset: 0;
+  background-image: var(--sheet);
+  background-size: 500% 400%;
+  background-repeat: no-repeat;
+  filter: url(#clean);
+  pointer-events: none;
+}
+
+.bunto-art2 {
+  opacity: 0;
+}
+
+.bunto-art2.swap {
+  transition: opacity 0.35s ease;
+}
+
+.bunto-fly {
+  position: fixed;
+  inset: auto;
+  z-index: 1000;
+  pointer-events: none;
+  filter: url(#clean) drop-shadow(0 10px 14px rgba(90, 70, 60, 0.18));
+}
+
+/* Close button */
+.bunto-close {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: max(34px, calc(44 * var(--u)));
+  height: max(34px, calc(44 * var(--u)));
+  border-radius: 9999px;
+  border: 1px solid var(--line);
+  background: rgba(249, 242, 233, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink);
+  z-index: 300;
+  opacity: 0;
+  transform: translate(-50%, -50%) scale(0.6);
+  pointer-events: none;
+  cursor: pointer;
+  transition:
+    opacity 0.35s ease,
+    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.25s ease;
+}
+
+.bunto-close svg {
+  width: 36%;
+  height: 36%;
+}
+
+.bunto-close:hover {
+  border-color: var(--ink);
+}
+
+.bunto-hero.detail .bunto-close {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+  pointer-events: auto;
+  transition-delay: 0.25s, 0.25s, 0s;
+}
+
+/* Product panel */
+.bunto-panel {
+  position: absolute;
+  left: calc(905 * var(--u));
+  top: calc(368 * var(--u));
+  width: calc(400 * var(--u));
+  z-index: 250;
+  pointer-events: none;
+}
+
+.bunto-hero.detail .bunto-panel {
+  pointer-events: auto;
+}
+
+.bunto-panel > * {
+  opacity: 0;
+  transform: translateY(calc(18 * var(--u)));
+  transition:
+    opacity 0.55s ease,
+    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.bunto-hero.detail .bunto-panel > * {
+  opacity: 1;
+  transform: none;
+}
+
+.bunto-hero.detail .bunto-panel > *:nth-child(1) { transition-delay: 0s; }
+.bunto-hero.detail .bunto-panel > *:nth-child(2) { transition-delay: 0.06s; }
+.bunto-hero.detail .bunto-panel > *:nth-child(3) { transition-delay: 0.12s; }
+.bunto-hero.detail .bunto-panel > *:nth-child(4) { transition-delay: 0.18s; }
+.bunto-hero.detail .bunto-panel > *:nth-child(5) { transition-delay: 0.24s; }
+
+.bunto-cat {
+  font-size: max(8px, calc(9.5 * var(--u))) !important;
+  color: var(--muted) !important;
+}
+
+.bunto-title {
+  font-size: calc(34 * var(--u));
+  font-weight: 500;
+  letter-spacing: -0.025em;
+  line-height: 1.1;
+  color: var(--ink);
+  margin: calc(12 * var(--u)) 0 calc(14 * var(--u));
+}
+
+.bunto-desc {
+  font-size: max(12px, calc(14 * var(--u)));
+  line-height: 1.6;
+  color: var(--muted);
+  max-width: 30em;
+}
+
+.bunto-swatches {
+  display: flex;
+  align-items: center;
+  gap: calc(12 * var(--u));
+  margin: calc(26 * var(--u)) 0 calc(30 * var(--u));
+}
+
+.bunto-swatch {
+  position: relative;
+  width: max(18px, calc(24 * var(--u)));
+  height: max(18px, calc(24 * var(--u)));
+  border-radius: 9999px;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.bunto-swatch::after {
+  content: "";
+  position: absolute;
+  inset: calc(-5 * var(--u));
+  border-radius: 9999px;
+  border: 1px solid var(--ink);
+  opacity: 0;
+  transform: scale(0.8);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.bunto-swatch[aria-checked="true"]::after {
+  opacity: 0.7;
+  transform: scale(1);
+}
+
+.bunto-add-btn {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--ink);
+  padding: 0 0 4px;
+  font-size: max(8px, calc(9.5 * var(--u))) !important;
+  cursor: pointer;
+}
+
+.rv {
+  opacity: 0;
+}
+
+/* Phone portrait */
+@media (max-width: 820px) and (min-height: 521px) {
+  .bunto-hero {
+    --u: min(calc(100vw / 600), calc(100vh / 1100));
+  }
+
+  .bunto-tagline,
+  .bunto-left-label,
+  .bunto-right-label,
+  .bunto-vert-wrap,
+  .bunto-menu-link,
+  .bunto-scroll-text {
+    display: none;
+  }
+
+  .bunto-logo {
+    left: 20px;
+    top: 22px;
+    font-size: 24px;
+  }
+
+  .bunto-nav {
+    right: 20px;
+    top: 18px;
+  }
+
+  .bunto-stage {
+    top: 45%;
+  }
+
+  .bunto-ghost {
+    top: calc(150 * var(--u));
+    font-size: calc(250 * var(--u));
+  }
+
+  .bunto-index {
+    left: 20px;
+    bottom: 26px;
+  }
+
+  .bunto-index-num-box {
+    font-size: 34px;
+  }
+
+  .bunto-index-bar {
+    height: 22px;
+    margin: 0 12px;
+  }
+
+  .bunto-scroll-hint {
+    left: auto;
+    right: 20px;
+    bottom: 34px;
+    transform: none;
+  }
+
+  .bunto-panel {
+    left: calc(50% - 270 * var(--u));
+    top: calc(585 * var(--u));
+    width: calc(540 * var(--u));
+  }
+
+  .bunto-cat {
+    font-size: 9px !important;
+  }
+
+  .bunto-title {
+    font-size: 24px;
+  }
+
+  .bunto-desc {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  .bunto-swatches {
+    gap: 12px;
+    margin: 12px 0 14px;
+  }
+
+  .bunto-add-btn {
+    font-size: 9px !important;
+  }
+}
+
+/* Landscape phone */
+@media (max-width: 820px) and (max-height: 520px) {
+  .bunto-hero {
+    --u: min(calc(100vw / 1440), calc(100vh / 900));
+    --n: calc(100vw / 1000);
+  }
+
+  .bunto-stage {
+    top: 50%;
+  }
+
+  .bunto-panel {
+    left: calc(905 * var(--u));
+    top: calc(330 * var(--u));
+    width: calc(430 * var(--u));
+  }
+
+  .bunto-title {
+    font-size: 20px;
+  }
+
+  .bunto-desc {
+    font-size: 11px;
+  }
+}
+
+@media (max-height: 520px) {
+  .bunto-vert-wrap {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bunto-panel > *,
+  .bunto-index-label,
+  .bunto-dot,
+  .bunto-swatch::after,
+  .bunto-art2.swap,
+  .bunto-close,
+  .bunto-bag-badge {
+    transition: none !important;
+  }
+}

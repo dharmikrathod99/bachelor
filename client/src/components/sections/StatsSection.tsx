@@ -1,66 +1,125 @@
 'use client'
 
-import { Award, Briefcase, Globe, Layers } from 'lucide-react'
-import { CountingNumber } from '@animate-ui/react/primitives/texts/counting-number'
+import { useState } from 'react'
 import { Effect } from '@animate-ui/react/primitives/effects/effect'
+import LiquidDrag, { type LiquidDragItem } from '@/components/reactbits/LiquidDrag'
 import { siteConfig } from '@/content/site'
 
-const statIcons = [Award, Briefcase, Globe, Layers]
+const EXPERTISE_SLIDES: LiquidDragItem[] = [
+  {
+    title: 'Custom Web Dev',
+    image: '/images/expertise-web-mascot.jpg',
+    background: '#22d3ee',
+    color: '#3E3A3C',
+    imageScale: 1.18,
+    alt: '3D mascot holding a laptop for Custom Web Development',
+  },
+  {
+    title: 'Full-Stack Apps',
+    image: '/images/expertise-fullstack-mascot.jpg',
+    background: '#ec4899',
+    color: '#F9F2E9',
+    imageScale: 1.18,
+    alt: '3D mascot assembling full-stack database and API blocks',
+  },
+  {
+    title: 'AI Automation',
+    image: '/images/expertise-ai-mascot.jpg',
+    background: '#a3e635',
+    color: '#3E3A3C',
+    imageScale: 1.18,
+    alt: '3D mascot with floating AI assistant and automation gears',
+  },
+  {
+    title: 'SEO & Speed',
+    image: '/images/expertise-seo-mascot.jpg',
+    background: '#FED41A',
+    color: '#3E3A3C',
+    imageScale: 1.18,
+    alt: '3D mascot holding magnifying glass and rocket for Technical SEO',
+  },
+]
 
 export default function StatsSection() {
+  const [activeIndex, setActiveIndex] = useState(0)
+  const activeCapability = siteConfig.capabilities.items[activeIndex] ?? siteConfig.capabilities.items[0]
+  const activeSlide = EXPERTISE_SLIDES[activeIndex] ?? EXPERTISE_SLIDES[0]
+
   return (
     <section
-      className="relative z-40 -mt-10 overflow-hidden rounded-t-[40px] pb-28 pt-16 text-white shadow-[0_-20px_50px_rgba(5,7,15,0.22)] sm:rounded-t-[56px] sm:pb-32 sm:pt-20"
-      aria-label="Key Metrics"
-      style={{
-        background: `
-          radial-gradient(ellipse 65% 45% at 50% 10%, rgba(145, 198, 58, 0.10), transparent 70%),
-          linear-gradient(180deg, #0B1220 0%, #070B15 100%)
-        `,
-      }}
+      className="relative z-40 -mt-10 overflow-hidden rounded-t-[40px] border-t border-[#E6D9D2] bg-[#F5E6D9] pb-16 pt-10 text-[#3E3A3C] shadow-[0_-20px_50px_rgba(120,96,86,0.08)] sm:rounded-t-[56px] sm:pb-20 sm:pt-12"
+      aria-label="Technology and Engineering Expertise"
     >
-      <div className="mx-auto max-w-7xl px-5 sm:px-8">
-        <Effect inView inViewOnce fade slide={{ direction: 'up', offset: 16 }}>
-          <div className="mx-auto max-w-2xl text-center">
-            <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-[#91C63A]">
-              Track Record
-            </span>
-            <h2 className="font-apple mt-3 text-3xl font-semibold tracking-[-0.03em] text-white sm:text-4xl">
-              Delivering Measurable Business Growth
-            </h2>
-            <p className="mt-3 text-sm leading-relaxed text-white/65 sm:text-base">
-              Proven systems built across 16+ years of hands-on Local SEO, Google Business Profile, and website strategy work.
+      {/* Section Heading */}
+      <div className="mx-auto max-w-4xl px-5 pb-6 text-center sm:px-8">
+        <Effect inView inViewOnce fade slide={{ direction: 'up', offset: 14 }}>
+          <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.24em] text-[#716D71]">
+            {siteConfig.capabilities.eyebrow}
+          </span>
+          <h2 className="font-apple mt-1.5 text-2xl font-semibold tracking-[-0.03em] text-[#3E3A3C] sm:text-3xl">
+            {siteConfig.capabilities.title}
+          </h2>
+          <p className="mt-1.5 text-xs leading-relaxed text-[#716D71] sm:text-sm">
+            {siteConfig.capabilities.subtitle}
+          </p>
+        </Effect>
+      </div>
+
+      {/* Full-Width LiquidDrag Stage sized to fit inside a single viewport */}
+      <div className="w-full border-y-[3px] border-[#3E3A3C] bg-[#3E3A3C]">
+        <div className="h-[360px] w-full sm:h-[430px] lg:h-[480px]">
+          <LiquidDrag
+            items={EXPERTISE_SLIDES}
+            initialIndex={0}
+            duration={0.85}
+            dragSensitivity={1}
+            distortion={1}
+            dispersion={1}
+            shine={1}
+            titleSize={0.95}
+            imageSize={1}
+            rotateImages={false}
+            fontFamily="Bricolage Grotesque, Plus Jakarta Sans, sans-serif"
+            fontWeight={800}
+            maxDpr={2}
+            draggable
+            keyboard
+            showArrows
+            loop
+            ariaLabel="Technology and Engineering Expertise carousel"
+            onIndexChange={setActiveIndex}
+          />
+        </div>
+
+        {/* Active Slide Details Bar */}
+        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-5 py-4 text-center sm:flex-row sm:px-8 sm:text-left">
+          <div>
+            <div className="flex items-center justify-center gap-2.5 sm:justify-start">
+              <span
+                className="inline-block h-2.5 w-2.5 rounded-full"
+                style={{ backgroundColor: activeSlide.background }}
+              />
+              <h3 className="font-heading text-base font-black text-[#F9F2E9] sm:text-lg">
+                {activeCapability.title}
+              </h3>
+            </div>
+            <p className="mt-0.5 max-w-2xl text-xs font-medium leading-relaxed text-[#F9F2E9]/75 sm:text-sm">
+              {activeCapability.description}
             </p>
           </div>
-        </Effect>
 
-        <div className="mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4 lg:gap-6">
-          {siteConfig.stats.map((stat, idx) => {
-            const Icon = statIcons[idx] ?? Award
-            return (
-              <Effect
-                key={stat.label}
-                inView
-                inViewOnce
-                fade
-                slide={{ direction: 'up', offset: 18 }}
-                delay={idx * 0.08}
-              >
-                <div className="group flex h-full flex-col items-center rounded-[24px] border border-white/10 bg-white/[0.04] p-7 text-center backdrop-blur-md transition-all duration-300 hover:-translate-y-1 hover:border-[#91C63A]/50 hover:bg-white/[0.07]">
-                  <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#91C63A]/15 text-[#91C63A] ring-1 ring-[#91C63A]/30 transition-transform duration-300 group-hover:scale-105">
-                    <Icon className="h-5 w-5" aria-hidden="true" />
-                  </span>
-                  <div className="font-apple mt-5 text-4xl font-bold tracking-[-0.03em] text-white sm:text-[42px]">
-                    <CountingNumber number={stat.value} inView inViewOnce />
-                    <span className="text-[#91C63A]">{stat.suffix}</span>
-                  </div>
-                  <p className="mt-2 text-xs font-medium text-white/70 sm:text-sm">
-                    {stat.label}
-                  </p>
-                </div>
-              </Effect>
-            )
-          })}
+          <div className="flex shrink-0 items-center gap-2">
+            {EXPERTISE_SLIDES.map((slide, idx) => (
+              <span
+                key={slide.title}
+                className="h-2.5 rounded-full transition-all duration-300"
+                style={{
+                  width: idx === activeIndex ? '28px' : '10px',
+                  backgroundColor: idx === activeIndex ? slide.background : 'rgba(249, 242, 233, 0.25)',
+                }}
+              />
+            ))}
+          </div>
         </div>
       </div>
     </section>

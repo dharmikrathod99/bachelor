@@ -9,7 +9,7 @@ export default function IndustryFaqSection() {
   const [openIndex, setOpenIndex] = useState<number | null>(null)
 
   return (
-    <section className="relative z-40 -mt-10 rounded-t-[40px] bg-white pb-24 pt-16 text-[#0F2230] shadow-[0_-18px_45px_rgba(5,7,15,0.08)] sm:rounded-t-[56px] sm:pb-28 sm:pt-20">
+    <section className="relative z-40 -mt-10 rounded-t-[40px] bg-white pb-24 pt-16 text-[#09090B] shadow-[0_-18px_45px_rgba(5,7,15,0.08)] sm:rounded-t-[56px] sm:pb-28 sm:pt-20">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <IndustrySectionHeader
           eyebrowTitle="Industry Questions"
@@ -26,7 +26,7 @@ export default function IndustryFaqSection() {
             return (
               <div
                 key={faq.question}
-                className="overflow-hidden rounded-xl border border-[#1A3548]/12 bg-[#F1F1F1]/45"
+                className="overflow-hidden rounded-xl border border-[#111111]/12 bg-[#FAFAFA]/45"
               >
                 <h3>
                   <button
@@ -35,11 +35,11 @@ export default function IndustryFaqSection() {
                     aria-expanded={isOpen}
                     aria-controls={panelId}
                     onClick={() => setOpenIndex(isOpen ? null : idx)}
-                    className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left font-heading text-sm font-bold text-[#1A3548] transition-colors hover:bg-[#1A3548]/[0.03] sm:text-base"
+                    className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left font-heading text-sm font-bold text-[#111111] transition-colors hover:bg-[#111111]/[0.03] sm:text-base"
                   >
                     <span>{faq.question}</span>
                     <ChevronDown
-                      className={`h-4 w-4 shrink-0 text-[#1A3548] transition-transform duration-300 ${
+                      className={`h-4 w-4 shrink-0 text-[#111111] transition-transform duration-300 ${
                         isOpen ? 'rotate-180' : ''
                       }`}
                     />
@@ -50,7 +50,7 @@ export default function IndustryFaqSection() {
                   role="region"
                   aria-labelledby={triggerId}
                   hidden={!isOpen}
-                  className="border-t border-[#1A3548]/10 bg-white px-5 py-4 text-sm leading-relaxed text-[#1A3548]/80"
+                  className="border-t border-[#111111]/10 bg-white px-5 py-4 text-sm leading-relaxed text-[#111111]/80"
                 >
                   {faq.answer}
                 </div>

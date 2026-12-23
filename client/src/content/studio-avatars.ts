@@ -63,7 +63,7 @@ export const leftStudioAvatars: StudioAvatarConfig[] = [
       },
       colors: {
         body: '#ff8f70',
-        eyes: '#1b193e',
+        eyes: '#141418',
       },
       face: {
         eyes: { width: 1, height: 1, gap: 1, shiftY: -0.04 },
@@ -130,7 +130,7 @@ export const leftStudioAvatars: StudioAvatarConfig[] = [
       },
       colors: {
         body: '#6be5a4',
-        eyes: '#1b193e',
+        eyes: '#141418',
       },
       face: {
         eyes: { width: 1.05, height: 1, gap: 1, shiftY: -0.06 },
@@ -197,7 +197,7 @@ export const leftStudioAvatars: StudioAvatarConfig[] = [
       },
       colors: {
         body: '#ffc46b',
-        eyes: '#1b193e',
+        eyes: '#141418',
       },
       face: {
         eyes: { width: 1, height: 0.95, gap: 1, shiftY: -0.02 },
@@ -276,7 +276,7 @@ export const leftStudioAvatars: StudioAvatarConfig[] = [
       },
       colors: {
         body: '#ff7eb6',
-        eyes: '#1b193e',
+        eyes: '#141418',
       },
       face: {
         eyes: { width: 1.05, height: 1.05, gap: 1, shiftY: -0.04 },
@@ -346,7 +346,7 @@ export const rightStudioAvatars: StudioAvatarConfig[] = [
       },
       colors: {
         body: '#6fd8ff',
-        eyes: '#1b193e',
+        eyes: '#141418',
       },
       face: {
         eyes: { width: 1, height: 1, gap: 1, shiftY: -0.03 },
@@ -401,7 +401,7 @@ export const rightStudioAvatars: StudioAvatarConfig[] = [
       },
       colors: {
         body: '#a8eb5b',
-        eyes: '#1b193e',
+        eyes: '#141418',
       },
       face: {
         eyes: { width: 1, height: 1, gap: 1, shiftY: -0.04 },
@@ -468,7 +468,7 @@ export const rightStudioAvatars: StudioAvatarConfig[] = [
       },
       colors: {
         body: '#b197ff',
-        eyes: '#1b193e',
+        eyes: '#141418',
       },
       face: {
         eyes: { width: 1, height: 1, gap: 1, shiftY: -0.03 },
@@ -523,7 +523,7 @@ export const rightStudioAvatars: StudioAvatarConfig[] = [
       },
       colors: {
         body: '#ffe670',
-        eyes: '#1b193e',
+        eyes: '#141418',
       },
       face: {
         eyes: { width: 1, height: 1, gap: 1, shiftY: -0.02 },

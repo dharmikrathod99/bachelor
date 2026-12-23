@@ -12,7 +12,7 @@ interface SpotlightCardProps {
 export default function SpotlightCard({
   children,
   className = '',
-  spotlightColor = 'rgba(145, 198, 58, 0.16)',
+  spotlightColor = 'rgba(47,107,255, 0.16)',
 }: SpotlightCardProps) {
   const divRef = useRef<HTMLDivElement>(null)
   const [position, setPosition] = useState({ x: 0, y: 0 })
@@ -46,7 +46,7 @@ export default function SpotlightCard({
           : `perspective(900px) rotateX(${tilt.rx}deg) rotateY(${tilt.ry}deg)`,
         transition: 'transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1)',
       }}
-      className={`relative overflow-hidden rounded-3xl border border-[#1A3548]/12 bg-white shadow-sm ${className}`}
+      className={`relative overflow-hidden rounded-3xl border border-[#111111]/12 bg-white shadow-sm ${className}`}
     >
       <div
         aria-hidden="true"

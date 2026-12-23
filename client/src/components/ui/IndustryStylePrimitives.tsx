@@ -13,10 +13,10 @@ export function IndustrySectionHeader({
 }) {
   return (
     <>
-      <div className={`border-b pb-5 text-center ${dark ? 'border-white/10' : 'border-[#1A3548]/10'}`}>
+      <div className={`border-b pb-5 text-center ${dark ? 'border-white/10' : 'border-[#111111]/10'}`}>
         <h2
           className={`font-apple text-2xl font-semibold tracking-[-0.03em] sm:text-3xl ${
-            dark ? 'text-white' : 'text-[#0F2230]'
+            dark ? 'text-white' : 'text-[#09090B]'
           }`}
         >
           {eyebrowTitle}
@@ -54,7 +54,7 @@ export function CornerBracketCard({
   className?: string
   dark?: boolean
 }) {
-  const bracketColor = dark ? 'border-[#91C63A]' : 'border-[#111827]'
+  const bracketColor = dark ? 'border-[#2F6BFF]' : 'border-[#111827]'
 
   return (
     <div

@@ -53,7 +53,7 @@ export default function CustomerJourney() {
     <section
       ref={sectionRef}
       id="customer-journey"
-      className="relative z-40 -mt-10 rounded-t-[40px] bg-white pb-24 pt-16 text-[#0F2230] shadow-[0_-18px_45px_rgba(5,7,15,0.08)] sm:rounded-t-[56px] sm:pb-28 sm:pt-20"
+      className="relative z-40 -mt-10 rounded-t-[40px] bg-white pb-24 pt-16 text-[#09090B] shadow-[0_-18px_45px_rgba(5,7,15,0.08)] sm:rounded-t-[56px] sm:pb-28 sm:pt-20"
     >
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <IndustrySectionHeader
@@ -71,7 +71,7 @@ export default function CustomerJourney() {
           >
             <div
               ref={lineFillRef}
-              className="h-full w-full origin-left rounded-full bg-[#91C63A] transition-transform duration-150"
+              className="h-full w-full origin-left rounded-full bg-[#2F6BFF] transition-transform duration-150"
               style={{ transform: 'scaleX(0)' }}
             />
           </div>
@@ -86,14 +86,14 @@ export default function CustomerJourney() {
                   key={node.step}
                   className={`relative z-10 flex h-full flex-col items-center rounded-3xl border bg-white p-6 text-center transition-all duration-500 ${
                     isLit
-                      ? 'border-[#91C63A] shadow-[0_14px_34px_rgba(145,198,58,0.16)]'
-                      : 'border-[#E2E8F0] shadow-[0_4px_16px_rgba(15,34,48,0.04)]'
+                      ? 'border-[#2F6BFF] shadow-[0_14px_34px_rgba(47,107,255,0.16)]'
+                      : 'border-[#E2E8F0] shadow-[0_4px_16px_rgba(9,9,11,0.04)]'
                   }`}
                 >
                   <span
                     className={`relative z-10 flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl transition-colors duration-500 ${
                       isLit
-                        ? 'bg-[#91C63A] text-[#0F2230] shadow-[0_6px_16px_rgba(145,198,58,0.3)]'
+                        ? 'bg-[#2F6BFF] text-white shadow-[0_6px_16px_rgba(47,107,255,0.3)]'
                         : 'bg-[#F1F5F9] text-[#64748B]'
                     }`}
                   >
@@ -107,7 +107,7 @@ export default function CustomerJourney() {
                   >
                     Step {node.step}
                   </span>
-                  <h3 className="mt-1.5 font-heading text-[15px] font-bold leading-snug text-[#1A3548]">
+                  <h3 className="mt-1.5 font-heading text-[15px] font-bold leading-snug text-[#111111]">
                     {node.title}
                   </h3>
                   <p className="mt-2 text-xs leading-relaxed text-[#475569]">
@@ -126,15 +126,15 @@ export default function CustomerJourney() {
             aria-live="polite"
             className={`inline-flex items-center gap-3 rounded-2xl border px-5 py-3.5 transition-all duration-500 ${
               showToast
-                ? 'translate-y-0 border-[#91C63A] bg-[#0F2230] text-[#F1F1F1] opacity-100 shadow-xl'
-                : 'translate-y-2 border-[#1A3548]/15 bg-white text-[#1A3548]/60 opacity-60'
+                ? 'translate-y-0 border-[#2F6BFF] bg-[#09090B] text-[#FAFAFA] opacity-100 shadow-xl'
+                : 'translate-y-2 border-[#111111]/15 bg-white text-[#111111]/60 opacity-60'
             }`}
           >
-            <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#91C63A] text-[#0F2230]">
+            <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#2F6BFF] text-white">
               <CheckCircle2 className="h-4 w-4" />
             </span>
             <div>
-              <p className="text-xs font-extrabold uppercase tracking-wider text-[#91C63A]">
+              <p className="text-xs font-extrabold uppercase tracking-wider text-[#2F6BFF]">
                 {siteConfig.journey.toastTitle}
               </p>
               <p className="text-xs opacity-85">{siteConfig.journey.toastBody}</p>

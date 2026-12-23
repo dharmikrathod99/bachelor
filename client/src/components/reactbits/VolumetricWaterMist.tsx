@@ -201,7 +201,7 @@ export default function VolumetricWaterMist({
     let hoverTarget = 0
     let hoverCurrent = 0
     let mouseTarget = [0.5, 0.5]
-    let mouseCurrent = [0.5, 0.5]
+    const mouseCurrent = [0.5, 0.5]
     let rafId = 0
 
     const resize = () => {

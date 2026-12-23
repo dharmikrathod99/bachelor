@@ -19,9 +19,15 @@ import {
 const app = express()
 const port = Number(process.env.PORT || 5000)
 
+const parseOrigins = (raw: string | undefined, fallback: string) =>
+  (raw || fallback)
+    .split(',')
+    .map((origin) => origin.trim().replace(/\/+$/, ''))
+    .filter(Boolean)
+
 const allowedOrigins = [
-  process.env.ADMIN_ORIGIN || 'http://localhost:3001',
-  process.env.CLIENT_ORIGIN || 'http://localhost:3000',
+  ...parseOrigins(process.env.ADMIN_ORIGIN, 'http://localhost:3001'),
+  ...parseOrigins(process.env.CLIENT_ORIGIN, 'http://localhost:3000'),
 ]
 
 app.use(
@@ -174,7 +180,7 @@ app.get('/api/admin/overview', requireAdminAuth, async (_req, res) => {
     const googleConfigured = Boolean(
       process.env.GOOGLE_CSE_API_KEY && process.env.GOOGLE_CSE_CX
     )
-    const domain = process.env.SITE_DOMAIN || 'ranupatelwebexpert.com'
+    const domain = process.env.SITE_DOMAIN || 'bachelor.com'
 
     if (!dbConnected) {
       res.json({
@@ -216,7 +222,7 @@ app.post('/api/admin/ranks/check', requireAdminAuth, async (req, res) => {
   try {
     const apiKey = process.env.GOOGLE_CSE_API_KEY
     const cx = process.env.GOOGLE_CSE_CX
-    const domain = process.env.SITE_DOMAIN || 'ranupatelwebexpert.com'
+    const domain = process.env.SITE_DOMAIN || 'bachelor.com'
 
     if (!apiKey || !cx) {
       res.status(400).json({

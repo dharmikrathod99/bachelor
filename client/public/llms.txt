@@ -1,0 +1,25 @@
+# Bachelor — Freelance Full-Stack Developer
+
+> I'm Bachelor, a freelance full-stack developer building fast, SEO-friendly websites and web apps with React, Next.js, Node.js, Express, MongoDB, and PostgreSQL.
+
+## Summary
+- Name: Bachelor
+- Role: Freelance Full-Stack Developer
+- Location: Ahmedabad, India (working remotely worldwide)
+- Website: https://bachelor.com
+- Email: info@bachelor.com
+
+## Services
+- Custom Web App Development (/services/nextjs-development): React and Next.js apps built for speed and scale.
+- Business & Portfolio Websites (/services/react-development): Fast, responsive sites that bring in leads.
+- API & Backend Development (/services/nodejs-api-development): Secure Node.js and Express APIs with MongoDB or PostgreSQL.
+- Performance & Technical SEO (/services/technical-seo): Core Web Vitals, clean code, schema, and crawlable structure.
+
+## Key Pages
+- Home: https://bachelor.com/
+- Services: https://bachelor.com/services
+- Projects: https://bachelor.com/projects
+- Blog: https://bachelor.com/blog
+- About: https://bachelor.com/about
+- FAQ: https://bachelor.com/faq
+- Contact: https://bachelor.com/contact

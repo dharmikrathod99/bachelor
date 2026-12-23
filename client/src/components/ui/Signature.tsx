@@ -13,10 +13,10 @@ interface SignatureProps {
 }
 
 export default function Signature({
-  name = 'Ranu',
-  subtitle = 'Ranu Patel • Local SEO & Web Strategist',
+  name = 'Bachelor',
+  subtitle = 'Bachelor • Full-Stack Developer',
   inkColor = 'rgba(255, 255, 255, 0.92)',
-  accentColor = '#91C63A',
+  accentColor = '#2F6BFF',
   loopIntervalMs = 5000,
   className = '',
 }: SignatureProps) {
@@ -35,27 +35,43 @@ export default function Signature({
 
   const strokes = [
     {
-      // Capital "R"
-      d: 'M 28 62 C 30 42 31 24 33 16 C 48 12 66 17 63 30 C 60 40 43 44 32 43 C 44 46 56 57 65 63',
+      // Capital "D"
+      d: 'M 22 60 L 24 18 M 20 19 C 46 14 58 26 55 41 C 52 56 36 62 19 59',
       color: inkColor,
       width: 2.8,
       delay: 0.1,
-      duration: 0.75,
+      duration: 0.55,
     },
     {
-      // Cursive "anu"
-      d: 'M 68 56 C 74 44 86 43 88 52 C 89 59 77 63 72 57 C 78 57 87 51 91 45 C 90 53 91 59 96 59 C 101 59 106 48 112 46 C 113 52 112 59 114 59 C 118 53 125 45 131 46 C 135 48 134 59 140 59 C 146 59 151 49 155 45 C 154 53 156 60 163 59 C 169 58 176 50 180 44 C 180 54 183 61 193 57 C 202 53 210 47 218 43',
+      // Capital "R"
+      d: 'M 65 60 L 67 18 C 86 15 95 24 91 33 C 87 40 75 41 67 40 C 77 43 87 54 96 60',
+      color: inkColor,
+      width: 2.8,
+      delay: 0.55,
+      duration: 0.55,
+    },
+    {
+      // Dot "."
+      d: 'M 103 58 C 103 56.5 105.5 56.5 105.5 58 C 105.5 59.5 103 59.5 103 58',
+      color: accentColor,
+      width: 3,
+      delay: 1.0,
+      duration: 0.15,
+    },
+    {
+      // Cursive "developer"
+      d: 'M 129 45 C 122 41 114 45 114 53 C 114 59 122 60 128 54 C 130 43 132 25 132 20 C 131 38 130 53 133 58 C 137 59 144 52 146 47 C 146 43 141 43 139 48 C 138 54 143 59 150 56 C 154 54 157 46 159 45 C 160 51 162 58 165 58 C 169 58 173 49 175 45 C 178 49 183 49 185 45 C 185 42 180 43 178 48 C 177 54 182 59 189 56 C 194 52 200 32 202 22 C 202 20 198 22 197 32 C 196 44 197 56 203 58 C 208 59 213 53 215 47 C 216 42 209 42 207 48 C 206 55 212 59 218 55 C 221 53 223 48 225 45 C 226 52 224 66 222 70 C 224 58 228 45 234 45 C 239 45 240 53 235 57 C 231 59 227 56 227 53 C 235 56 245 52 248 46 C 249 42 243 43 241 48 C 240 54 246 59 253 56 C 257 54 260 47 262 44 C 264 47 267 47 270 46 C 269 53 271 59 278 57 C 285 55 294 49 300 45',
       color: inkColor,
       width: 2.5,
-      delay: 0.8,
-      duration: 1.15,
+      delay: 1.1,
+      duration: 1.35,
     },
     {
       // Underline flourish
-      d: 'M 34 73 C 92 68 164 66 226 71',
+      d: 'M 24 73 C 105 68 215 66 304 71',
       color: accentColor,
       width: 2.1,
-      delay: 1.9,
+      delay: 2.35,
       duration: 0.55,
     },
   ]
@@ -77,8 +93,8 @@ export default function Signature({
     >
       <svg
         key={replayKey}
-        viewBox="0 0 250 86"
-        className="h-16 w-48 overflow-visible sm:h-[70px] sm:w-52"
+        viewBox="0 0 320 86"
+        className="h-16 w-56 overflow-visible sm:h-[70px] sm:w-64"
         aria-label={`${name} handwritten signature`}
       >
         {strokes.map((stroke, idx) =>

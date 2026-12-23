@@ -4,50 +4,50 @@ import { siteConfig } from '@/content/site'
 import ContactSection from '@/components/sections/ContactSection'
 
 export const metadata: Metadata = {
-  title: 'Services',
+  title: 'Services & Tech Stack',
   description:
-    'Local SEO, Google Business Profile Optimisation, Website Strategy & Development, AI Search Visibility, and comprehensive SEO Audits.',
+    'Full-stack web development with React.js, Next.js, Node.js, Express.js, MongoDB, System Design, Technical SEO & GEO optimization.',
   alternates: { canonical: '/services' },
 }
 
 export default function ServicesPage() {
   return (
     <>
-      <section className="bg-[#0F2230] pb-16 pt-36 text-[#F1F1F1]">
+      <section className="bg-[#F5E6D9] border-b border-[#E6D9D2] pb-16 pt-36 text-[#3E3A3C]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <p className="text-xs font-extrabold uppercase tracking-[0.18em] text-[#91C63A]">
-            SERVICES
+          <p className="text-xs font-extrabold uppercase tracking-[0.18em] text-[#3E3A3C]">
+            SERVICES &amp; TECH STACK
           </p>
           <h1 className="mt-3 max-w-3xl font-heading text-4xl font-extrabold tracking-tight sm:text-5xl">
-            Local SEO, Google Business Profile &amp; Website Strategy
+            React, Next.js, Node.js &amp; MongoDB Engineering
           </h1>
-          <p className="mt-4 max-w-2xl text-base text-[#F1F1F1]/80 sm:text-lg">
-            Practical, conversion-focused systems engineered to turn local searchers into qualified client enquiries.
+          <p className="mt-4 max-w-2xl text-base text-[#716D71] sm:text-lg">
+            Full-stack architecture, clean REST APIs, and Core Web Vitals optimization built to ship fast and scale cleanly.
           </p>
         </div>
       </section>
 
-      <section className="bg-[#F1F1F1] py-20">
+      <section className="bg-[#F9F2E9] py-20">
         <div className="mx-auto max-w-7xl space-y-8 px-4 sm:px-6 lg:px-8">
           {siteConfig.services.map((service) => (
             <article
               key={service.id}
               id={service.id}
-              className="scroll-mt-28 rounded-3xl border border-[#1A3548]/12 bg-white p-8 shadow-sm sm:p-10"
+              className="scroll-mt-28 rounded-3xl border border-[#E6D9D2] bg-[#F9F2E9] p-8 shadow-sm sm:p-10"
             >
               <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-start">
                 <div className="max-w-xl">
-                  <h2 className="font-heading text-2xl font-extrabold text-[#1A3548] sm:text-3xl">
+                  <h2 className="font-heading text-2xl font-extrabold text-[#3E3A3C] sm:text-3xl">
                     {service.title}
                   </h2>
-                  <p className="mt-3 text-base leading-relaxed text-[#1A3548]/80">
+                  <p className="mt-3 text-base leading-relaxed text-[#3E3A3C]/80">
                     {service.description}
                   </p>
                   <a
                     href={siteConfig.brand.calendlyUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="mt-6 inline-flex items-center gap-2 rounded-xl bg-[#91C63A] px-5 py-3 text-sm font-bold text-[#0F2230]"
+                    className="mt-6 inline-flex items-center gap-2 rounded-xl bg-[#3E3A3C] px-5 py-3 text-sm font-bold text-white"
                   >
                     <span>Discuss {service.title}</span>
                     <ArrowUpRight className="h-4 w-4" />
@@ -58,9 +58,9 @@ export default function ServicesPage() {
                   {service.outcomes.map((outcome) => (
                     <li
                       key={outcome}
-                      className="flex items-start gap-2.5 rounded-2xl bg-[#F1F1F1] p-4 text-sm font-medium text-[#1A3548]"
+                      className="flex items-start gap-2.5 rounded-2xl bg-[#F9F2E9] p-4 text-sm font-medium text-[#3E3A3C]"
                     >
-                      <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#1A3548]" />
+                      <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#3E3A3C]" />
                       <span>{outcome}</span>
                     </li>
                   ))}
@@ -71,19 +71,19 @@ export default function ServicesPage() {
 
           <article
             id="seo-audit"
-            className="scroll-mt-28 rounded-3xl border border-[#1A3548]/12 bg-[#1A3548] p-8 text-[#F1F1F1] sm:p-10"
+            className="scroll-mt-28 rounded-3xl border border-[#E6D9D2] bg-[#3E3A3C] p-8 text-[#3E3A3C] sm:p-10"
           >
             <h2 className="font-heading text-2xl font-extrabold sm:text-3xl">
               Comprehensive SEO &amp; Website Audit
             </h2>
-            <p className="mt-3 max-w-2xl text-base text-[#F1F1F1]/80">
+            <p className="mt-3 max-w-2xl text-base text-[#716D71]">
               A detailed teardown of your website speed, Google Business Profile signals, local keyword gaps, and competitor positioning—delivered with a clear action roadmap.
             </p>
             <a
               href={siteConfig.brand.calendlyUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-6 inline-flex items-center gap-2 rounded-xl bg-[#91C63A] px-6 py-3.5 text-sm font-extrabold text-[#0F2230]"
+              className="mt-6 inline-flex items-center gap-2 rounded-xl bg-[#3E3A3C] px-6 py-3.5 text-sm font-extrabold text-[#F9F2E9]"
             >
               <span>Book Free Strategy Audit</span>
               <ArrowUpRight className="h-4 w-4" />

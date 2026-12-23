@@ -1,6 +1,6 @@
-# Ranu Patel Web Expert — Next.js 15 Marketing Website
+# DR.developer Web Expert — Next.js 15 Marketing Website
 
-Modern, animated, SEO-optimized marketing website for **Ranu Patel Web Expert (RP Web Expert)** built with Next.js 15 (App Router), TypeScript, Tailwind CSS v4, React Bits, Motion, GSAP + ScrollTrigger, Lenis, OGL, and Lucide Icons.
+Modern, animated, SEO-optimized marketing website for **DR.developer** built with Next.js 15 (App Router), TypeScript, Tailwind CSS v4, React Bits, Motion, GSAP + ScrollTrigger, Lenis, OGL, and Lucide Icons.
 
 ## Quick Start
 

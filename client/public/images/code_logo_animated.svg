@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="700" viewBox="0 0 700 700" role="img" aria-labelledby="title desc">
+<title id="title">Code Development Logo</title>
+<desc id="desc">Glossy 3D-style code symbol in a laptop frame, using charcoal, lavender, purple, pink and gold. Transparent background.</desc>
+<defs>
+ <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d5c4ff"/><stop offset=".5" stop-color="#a783f5"/><stop offset="1" stop-color="#6943c7"/></linearGradient>
+ <linearGradient id="pink" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffabc7"/><stop offset="1" stop-color="#ed5c91"/></linearGradient>
+ <linearGradient id="dark" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#55505c"/><stop offset=".55" stop-color="#302c36"/><stop offset="1" stop-color="#17151d"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffe18a"/><stop offset="1" stop-color="#f3aa27"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="10" result="b"/><feOffset dy="12" result="o"/><feColorMatrix in="o" type="matrix" values="0 0 0 0 .12 0 0 0 0 .08 0 0 0 0 .22 0 0 0 .38 0" result="s"/><feMerge><feMergeNode in="s"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <style>
+    .screen-pulse { animation: screenPower 1.5s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .code-pulse { animation: codePower 1.5s ease-in-out infinite; }
+    @keyframes screenPower {
+      0%, 12%, 100% { opacity: .28; filter: brightness(.62); }
+      28%, 78% { opacity: 1; filter: brightness(1.22); }
+      90% { opacity: .35; filter: brightness(.7); }
+    }
+    @keyframes codePower {
+      0%, 12%, 100% { opacity: .22; }
+      28%, 78% { opacity: 1; }
+      90% { opacity: .3; }
+    }
+  </style>
+</defs>
+<!-- Raised code screen -->
+<g filter="url(#shadow)">
+ <rect x="152" y="102" width="396" height="380" rx="66" fill="url(#purple)" stroke="#e1d5ff" stroke-width="9"/>
+ <rect class="screen-pulse" x="176" y="126" width="348" height="332" rx="48" fill="url(#dark)" stroke="#7855c9" stroke-width="5"/>
+ <path d="M204 157 Q350 112 492 157" fill="none" stroke="#fff" stroke-width="8" opacity=".12" stroke-linecap="round"/>
+ <circle cx="216" cy="164" r="8" fill="#ff8eae"/><circle cx="244" cy="164" r="8" fill="#ffd16a"/><circle cx="272" cy="164" r="8" fill="#9fe2bd"/>
+</g>
+<!-- </> code glyph -->
+<g class="code-pulse" filter="url(#shadow)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M294 235 L237 291 L294 347" stroke="#f6efff" stroke-width="31"/>
+ <path d="M406 235 L463 291 L406 347" stroke="url(#pink)" stroke-width="31"/>
+ <path d="M372 218 L328 365" stroke="url(#gold)" stroke-width="29"/>
+ <path d="M294 235 L237 291 L294 347" stroke="#fff" stroke-width="8" opacity=".55"/>
+ <path d="M406 235 L463 291 L406 347" stroke="#ffd3e1" stroke-width="7" opacity=".6"/>
+</g>
+<!-- Laptop base -->
+<g filter="url(#shadow)">
+ <path d="M126 493 Q126 478 144 478 H556 Q574 478 574 493 L612 548 Q620 563 598 563 H102 Q80 563 88 548 Z" fill="url(#purple)" stroke="#d9caff" stroke-width="8"/>
+ <path d="M178 497 H522 L547 535 H153 Z" fill="url(#dark)" stroke="#b59af5" stroke-width="5"/>
+ <path d="M286 548 H414" stroke="#f8f2ff" stroke-width="8" stroke-linecap="round" opacity=".8"/>
+ <path d="M114 547 Q350 570 586 547" fill="none" stroke="#fff" stroke-width="4" opacity=".38"/>
+</g>
+<!-- Connected nodes -->
+<g filter="url(#shadow)">
+ <path d="M168 218 C112 193 91 220 87 263" fill="none" stroke="url(#pink)" stroke-width="10" stroke-linecap="round"/>
+ <circle cx="87" cy="271" r="15" fill="url(#pink)" stroke="#ffd4e2" stroke-width="5"/>
+ <path d="M532 219 C586 194 607 221 612 263" fill="none" stroke="url(#gold)" stroke-width="10" stroke-linecap="round"/>
+ <circle cx="612" cy="271" r="15" fill="url(#gold)" stroke="#fff0bf" stroke-width="5"/>
+</g>
+<!-- Decorative sparkles -->
+<g filter="url(#glow)">
+ <path d="M570 105 Q578 135 608 143 Q578 151 570 181 Q562 151 532 143 Q562 135 570 105Z" fill="url(#gold)"/>
+ <path d="M120 390 Q127 414 151 421 Q127 428 120 452 Q113 428 89 421 Q113 414 120 390Z" fill="url(#pink)"/>
+ <circle cx="554" cy="389" r="9" fill="#fff"/><circle cx="151" cy="154" r="7" fill="#fff"/>
+</g>
+</svg>

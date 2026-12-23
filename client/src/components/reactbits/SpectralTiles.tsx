@@ -42,19 +42,19 @@ export default function SpectralTiles({
       <div className="pointer-events-none absolute inset-0">
         {/* Primary Green Spectral Glow */}
         <div
-          className={`absolute -right-24 -top-20 h-[440px] w-[440px] rounded-full bg-[#91C63A]/35 blur-[90px] ${
+          className={`absolute -right-24 -top-20 h-[440px] w-[440px] rounded-full bg-[#2F6BFF]/35 blur-[90px] ${
             reducedMotion ? '' : 'animate-[spectral-drift-1_14s_ease-in-out_infinite]'
           }`}
         />
         {/* Secondary Navy-Teal Spectral Glow */}
         <div
-          className={`absolute bottom-[-120px] right-[18%] h-[420px] w-[520px] rounded-full bg-[#1A3548]/22 blur-[100px] ${
+          className={`absolute bottom-[-120px] right-[18%] h-[420px] w-[520px] rounded-full bg-[#111111]/22 blur-[100px] ${
             reducedMotion ? '' : 'animate-[spectral-drift-2_18s_ease-in-out_infinite]'
           }`}
         />
         {/* Soft Mint/Green Accent Ribbon */}
         <div
-          className={`absolute left-[22%] top-[28%] h-[300px] w-[360px] rounded-full bg-[#91C63A]/20 blur-[85px] ${
+          className={`absolute left-[22%] top-[28%] h-[300px] w-[360px] rounded-full bg-[#2F6BFF]/20 blur-[85px] ${
             reducedMotion ? '' : 'animate-[spectral-drift-3_16s_ease-in-out_infinite]'
           }`}
         />
@@ -64,7 +64,7 @@ export default function SpectralTiles({
           <div
             className="absolute inset-0 transition-opacity duration-300"
             style={{
-              background: `radial-gradient(460px circle at ${pointer.x}% ${pointer.y}%, rgba(145, 198, 58, 0.24), rgba(26, 53, 72, 0.08) 45%, transparent 72%)`,
+              background: `radial-gradient(460px circle at ${pointer.x}% ${pointer.y}%, rgba(47,107,255, 0.24), rgba(17,17,17, 0.08) 45%, transparent 72%)`,
             }}
           />
         )}
@@ -75,8 +75,8 @@ export default function SpectralTiles({
         className="pointer-events-none absolute inset-0 backdrop-blur-[28px]"
         style={{
           backgroundImage: `
-            linear-gradient(to right, rgba(26, 53, 72, 0.07) 1px, transparent 1px),
-            linear-gradient(to bottom, rgba(26, 53, 72, 0.07) 1px, transparent 1px),
+            linear-gradient(to right, rgba(17,17,17, 0.07) 1px, transparent 1px),
+            linear-gradient(to bottom, rgba(17,17,17, 0.07) 1px, transparent 1px),
             linear-gradient(135deg, rgba(255, 255, 255, 0.55) 0%, rgba(255, 255, 255, 0.18) 100%)
           `,
           backgroundSize: `${tileSize}px ${tileSize}px, ${tileSize}px ${tileSize}px, 100% 100%`,

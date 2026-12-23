@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'RP Web Expert — Private Admin Panel',
+  title: 'Bachelor — Private Admin Panel',
   description: 'Private dashboard for chatbot lead summaries, enquiries, and live Google page rankings.',
   robots: { index: false, follow: false },
 }

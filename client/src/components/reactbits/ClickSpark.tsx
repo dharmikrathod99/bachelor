@@ -18,7 +18,7 @@ interface Spark {
 
 export default function ClickSpark({
   children,
-  sparkColor = '#91C63A',
+  sparkColor = '#2F6BFF',
   sparkCount = 8,
   className = '',
 }: ClickSparkProps) {

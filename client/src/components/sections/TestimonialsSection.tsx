@@ -22,6 +22,7 @@ function getInitials(name: string) {
 export default function TestimonialsSection() {
   const [page, setPage] = useState(0)
   const items = siteConfig.testimonials
+  if (!items || items.length === 0) return null
   const visibleItems = [
     items[page % items.length]!,
     items[(page + 1) % items.length]!,
@@ -31,11 +32,11 @@ export default function TestimonialsSection() {
   return (
     <section
       id="testimonials"
-      className="relative z-40 -mt-10 rounded-t-[40px] bg-[#060912] pb-24 pt-16 text-white shadow-[0_-18px_45px_rgba(5,7,15,0.28)] sm:rounded-t-[56px] sm:pb-28 sm:pt-20"
+      className="relative z-40 -mt-10 rounded-t-[40px] bg-[#050506] pb-24 pt-16 text-white shadow-[0_-18px_45px_rgba(5,7,15,0.28)] sm:rounded-t-[56px] sm:pb-28 sm:pt-20"
       style={{
         background: `
-          radial-gradient(ellipse 65% 40% at 50% 0%, rgba(145, 198, 58, 0.08), transparent 70%),
-          linear-gradient(180deg, #090E1A 0%, #05070E 100%)
+          radial-gradient(ellipse 65% 40% at 50% 0%, rgba(47,107,255, 0.08), transparent 70%),
+          linear-gradient(180deg, #09090B 0%, #050506 100%)
         `,
       }}
     >
@@ -58,10 +59,10 @@ export default function TestimonialsSection() {
               <CornerBracketCard dark className="flex h-full flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between">
-                    <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#91C63A] text-[#0F2230]">
+                    <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#2F6BFF] text-white">
                       <Quote className="h-4 w-4" aria-hidden="true" />
                     </span>
-                    <div className="flex items-center gap-0.5 text-[#91C63A]" aria-label="5 out of 5 stars">
+                    <div className="flex items-center gap-0.5 text-[#2F6BFF]" aria-label="5 out of 5 stars">
                       {Array.from({ length: 5 }).map((_, s) => (
                         <Star key={s} className="h-3.5 w-3.5 fill-current" />
                       ))}
@@ -74,7 +75,7 @@ export default function TestimonialsSection() {
                 </div>
 
                 <footer className="mt-6 flex items-center gap-3 border-t border-white/10 pt-4">
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#91C63A]/15 font-heading text-xs font-extrabold text-[#91C63A] ring-1 ring-[#91C63A]/30">
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#2F6BFF]/15 font-heading text-xs font-extrabold text-[#2F6BFF] ring-1 ring-[#2F6BFF]/30">
                     {getInitials(item.name)}
                   </span>
                   <div>
@@ -97,7 +98,7 @@ export default function TestimonialsSection() {
               aria-current={i === page ? 'true' : undefined}
               onClick={() => setPage(i)}
               className={`h-2.5 rounded-full transition-all duration-300 ${
-                i === page ? 'w-8 bg-[#91C63A]' : 'w-2.5 bg-white/25 hover:bg-white/50'
+                i === page ? 'w-8 bg-[#2F6BFF]' : 'w-2.5 bg-white/25 hover:bg-white/50'
               }`}
             />
           ))}

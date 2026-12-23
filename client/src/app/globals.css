@@ -1,10 +1,17 @@
 @import "tailwindcss";
 
 :root {
-  --color-navy: #1A3548;
-  --color-navy-deep: #0F2230;
-  --color-green: #91C63A;
-  --color-bg: #F1F1F1;
+  --color-navy: #3E3A3C;
+  --color-navy-deep: #2B2829;
+  --color-green: #22d3ee;
+  --color-bg: #F9F2E9;
+
+  /* Brand Studio Accent Palette */
+  --brand-cyan: #22d3ee;
+  --brand-pink: #ec4899;
+  --brand-lime: #a3e635;
+  --brand-coral: #fb7185;
+  --brand-gold: #FED41A;
 
   /* Derived tints using color-mix only (no new hues) */
   --color-navy-soft: color-mix(in srgb, var(--color-navy) 8%, transparent);

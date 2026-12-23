@@ -1,14 +1,14 @@
 @import "tailwindcss";
 
 :root {
-  --color-navy: #1A3548;
-  --color-navy-deep: #0F2230;
-  --color-green: #91C63A;
+  --color-navy: #111111;
+  --color-navy-deep: #09090B;
+  --color-green: #2F6BFF;
 }
 
 body {
   font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, sans-serif;
-  background-color: #F7F9FA;
-  color: #0F2230;
+  background-color: #F5F5F7;
+  color: #09090B;
   -webkit-font-smoothing: antialiased;
 }

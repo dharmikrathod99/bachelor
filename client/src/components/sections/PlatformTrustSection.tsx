@@ -84,12 +84,12 @@ export default function PlatformTrustSection() {
   return (
     <section
       aria-label="Recognized Across Top Platforms"
-      className="relative z-40 -mt-10 rounded-t-[40px] bg-white pb-24 pt-16 text-[#0F2230] shadow-[0_-18px_45px_rgba(5,7,15,0.16)] sm:rounded-t-[56px] sm:pb-28 sm:pt-20"
+      className="relative z-40 -mt-10 rounded-t-[40px] bg-white pb-24 pt-16 text-[#09090B] shadow-[0_-18px_45px_rgba(5,7,15,0.16)] sm:rounded-t-[56px] sm:pb-28 sm:pt-20"
     >
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         {/* Centered Apple-style Title + Thin Divider Line (matching Our Services & Our Work) */}
-        <div className="border-b border-[#1A3548]/10 pb-5 text-center">
-          <h2 className="font-apple text-2xl font-semibold tracking-[-0.03em] text-[#0F2230] sm:text-3xl">
+        <div className="border-b border-[#111111]/10 pb-5 text-center">
+          <h2 className="font-apple text-2xl font-semibold tracking-[-0.03em] text-[#09090B] sm:text-3xl">
             Industry Trust
           </h2>
         </div>

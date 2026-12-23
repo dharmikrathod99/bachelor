@@ -215,7 +215,7 @@ export default function AdminPage() {
 
   if (authState === 'checking') {
     return (
-      <div className="flex min-h-screen items-center justify-center bg-[#060912] text-sm font-medium text-white/75">
+      <div className="flex min-h-screen items-center justify-center bg-[#050506] text-sm font-medium text-white/75">
         Verifying private admin session...
       </div>
     )
@@ -227,8 +227,8 @@ export default function AdminPage() {
         className="flex min-h-screen items-center justify-center px-4 text-white"
         style={{
           background: `
-            radial-gradient(ellipse 65% 45% at 50% 15%, rgba(145, 198, 58, 0.14), transparent 70%),
-            linear-gradient(180deg, #090E1A 0%, #05070E 100%)
+            radial-gradient(ellipse 65% 45% at 50% 15%, rgba(47,107,255, 0.14), transparent 70%),
+            linear-gradient(180deg, #09090B 0%, #050506 100%)
           `,
         }}
       >
@@ -237,12 +237,12 @@ export default function AdminPage() {
           className="w-full max-w-md rounded-[28px] border border-white/12 bg-white/[0.04] p-8 shadow-[0_30px_80px_rgba(0,0,0,0.55)] backdrop-blur-xl sm:p-10"
         >
           <div className="flex items-center gap-3">
-            <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#91C63A] text-[#0F2230]">
+            <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#2F6BFF] text-white">
               <Lock className="h-5 w-5" />
             </span>
             <div>
               <h1 className="text-xl font-bold tracking-tight text-white">
-                RP Web Expert Admin
+                Bachelor Admin
               </h1>
               <p className="text-xs text-white/55">Private Growth &amp; SEO Console</p>
             </div>
@@ -256,7 +256,7 @@ export default function AdminPage() {
                 value={username}
                 onChange={(e) => setUsername(e.target.value)}
                 required
-                className="mt-1.5 w-full rounded-xl border border-white/15 bg-white/[0.06] px-4 py-2.5 text-sm text-white outline-none transition-colors focus:border-[#91C63A]"
+                className="mt-1.5 w-full rounded-xl border border-white/15 bg-white/[0.06] px-4 py-2.5 text-sm text-white outline-none transition-colors focus:border-[#2F6BFF]"
               />
             </div>
 
@@ -267,7 +267,7 @@ export default function AdminPage() {
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 required
-                className="mt-1.5 w-full rounded-xl border border-white/15 bg-white/[0.06] px-4 py-2.5 text-sm text-white outline-none transition-colors focus:border-[#91C63A]"
+                className="mt-1.5 w-full rounded-xl border border-white/15 bg-white/[0.06] px-4 py-2.5 text-sm text-white outline-none transition-colors focus:border-[#2F6BFF]"
               />
             </div>
           </div>
@@ -281,7 +281,7 @@ export default function AdminPage() {
           <button
             type="submit"
             disabled={loggingIn}
-            className="mt-6 w-full rounded-full bg-[#91C63A] py-3 text-sm font-extrabold text-[#0F2230] shadow-[0_10px_28px_rgba(145,198,58,0.28)] transition-transform hover:-translate-y-0.5 disabled:opacity-60"
+            className="mt-6 w-full rounded-full bg-[#2F6BFF] py-3 text-sm font-extrabold text-white shadow-[0_10px_28px_rgba(47,107,255,0.28)] transition-transform hover:-translate-y-0.5 disabled:opacity-60"
           >
             {loggingIn ? 'Signing in...' : 'Sign In to Dashboard'}
           </button>
@@ -408,16 +408,16 @@ export default function AdminPage() {
   ] as const
 
   return (
-    <div className="flex min-h-screen bg-[#F5F7FA] text-[#0F2230]">
+    <div className="flex min-h-screen bg-[#FAFAFA] text-[#09090B]">
       {/* Desktop Left Sidebar */}
-      <aside className="hidden w-68 shrink-0 flex-col justify-between border-r border-[#1A3548]/10 bg-[#0B1220] p-6 text-white lg:flex">
+      <aside className="hidden w-68 shrink-0 flex-col justify-between border-r border-[#111111]/10 bg-[#09090B] p-6 text-white lg:flex">
         <div>
           <div className="flex items-center gap-3">
-            <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#91C63A] text-sm font-extrabold text-[#0F2230]">
-              RP
+            <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#2F6BFF] text-sm font-extrabold text-white">
+              DR
             </span>
             <div>
-              <p className="text-sm font-bold tracking-tight text-white">RP Web Expert</p>
+              <p className="text-sm font-bold tracking-tight text-white">Bachelor</p>
               <p className="text-[11px] text-white/50">Private Admin Console</p>
             </div>
           </div>
@@ -433,7 +433,7 @@ export default function AdminPage() {
                   onClick={() => setActiveTab(item.id)}
                   className={`flex w-full items-center justify-between rounded-xl px-3.5 py-2.5 text-left text-xs font-semibold transition-all ${
                     active
-                      ? 'bg-[#91C63A] text-[#0F2230] shadow-sm'
+                      ? 'bg-[#2F6BFF] text-white shadow-sm'
                       : 'text-white/70 hover:bg-white/[0.06] hover:text-white'
                   }`}
                 >
@@ -443,7 +443,7 @@ export default function AdminPage() {
                   </span>
                   <span
                     className={`rounded-full px-2 py-0.5 text-[10px] font-bold ${
-                      active ? 'bg-[#0F2230]/15 text-[#0F2230]' : 'bg-white/10 text-white/70'
+                      active ? 'bg-[#09090B]/15 text-[#09090B]' : 'bg-white/10 text-white/70'
                     }`}
                   >
                     {item.count}
@@ -459,10 +459,10 @@ export default function AdminPage() {
           <div className="rounded-xl border border-white/10 bg-white/[0.04] p-3 text-[11px]">
             <div className="flex items-center justify-between">
               <span className="flex items-center gap-1.5 text-white/70">
-                <Database className="h-3.5 w-3.5 text-[#91C63A]" />
+                <Database className="h-3.5 w-3.5 text-[#2F6BFF]" />
                 MongoDB
               </span>
-              <span className={data?.dbConnected ? 'font-bold text-[#91C63A]' : 'font-bold text-amber-300'}>
+              <span className={data?.dbConnected ? 'font-bold text-[#2F6BFF]' : 'font-bold text-amber-300'}>
                 {data?.dbConnected ? 'Connected' : 'Offline'}
               </span>
             </div>
@@ -471,7 +471,7 @@ export default function AdminPage() {
                 <Globe className="h-3.5 w-3.5 text-sky-400" />
                 Google API
               </span>
-              <span className={data?.googleConfigured ? 'font-bold text-[#91C63A]' : 'text-white/45'}>
+              <span className={data?.googleConfigured ? 'font-bold text-[#2F6BFF]' : 'text-white/45'}>
                 {data?.googleConfigured ? 'Ready' : 'Not Set'}
               </span>
             </div>
@@ -491,36 +491,36 @@ export default function AdminPage() {
       {/* Main Content Area */}
       <div className="flex min-w-0 flex-1 flex-col">
         {/* Top Header */}
-        <header className="sticky top-0 z-20 border-b border-[#1A3548]/10 bg-white/90 px-4 py-3.5 backdrop-blur-xl sm:px-8">
+        <header className="sticky top-0 z-20 border-b border-[#111111]/10 bg-white/90 px-4 py-3.5 backdrop-blur-xl sm:px-8">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div>
-              <h2 className="text-lg font-bold tracking-tight text-[#0F2230] sm:text-xl">
+              <h2 className="text-lg font-bold tracking-tight text-[#09090B] sm:text-xl">
                 {activeTab === 'chats' && 'Chatbot Client Needs & Outcomes'}
                 {activeTab === 'enquiries' && 'Lead Enquiries'}
                 {activeTab === 'ranks' && 'Google Page Rankings'}
               </h2>
-              <p className="text-xs text-[#1A3548]/60">
-                {data?.domain || 'ranupatelwebexpert.com'} • Real-time private insights
+              <p className="text-xs text-[#111111]/60">
+                {data?.domain || 'bachelor.com'} • Real-time private insights
               </p>
             </div>
 
             <div className="flex items-center gap-2.5">
               {activeTab !== 'ranks' && (
                 <div className="relative">
-                  <Search className="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-[#1A3548]/45" />
+                  <Search className="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-[#111111]/45" />
                   <input
                     type="text"
                     value={searchQuery}
                     onChange={(e) => setSearchQuery(e.target.value)}
                     placeholder="Search name, email, city, service..."
-                    className="w-48 rounded-full border border-[#1A3548]/15 bg-[#F7F9FA] py-1.5 pl-8 pr-8 text-xs text-[#0F2230] outline-none focus:border-[#91C63A] sm:w-64"
+                    className="w-48 rounded-full border border-[#111111]/15 bg-[#F5F5F7] py-1.5 pl-8 pr-8 text-xs text-[#09090B] outline-none focus:border-[#2F6BFF] sm:w-64"
                   />
                   {searchQuery && (
                     <button
                       type="button"
                       onClick={() => setSearchQuery('')}
                       aria-label="Clear search"
-                      className="absolute right-2.5 top-1/2 -translate-y-1/2 rounded-full p-0.5 text-[#1A3548]/50 hover:bg-[#1A3548]/10 hover:text-[#0F2230]"
+                      className="absolute right-2.5 top-1/2 -translate-y-1/2 rounded-full p-0.5 text-[#111111]/50 hover:bg-[#111111]/10 hover:text-[#09090B]"
                     >
                       <X className="h-3 w-3" />
                     </button>
@@ -531,7 +531,7 @@ export default function AdminPage() {
               <button
                 type="button"
                 onClick={loadOverview}
-                className="inline-flex items-center gap-1.5 rounded-full border border-[#1A3548]/15 bg-white px-3.5 py-1.5 text-xs font-semibold text-[#0F2230] hover:bg-[#F1F1F1]"
+                className="inline-flex items-center gap-1.5 rounded-full border border-[#111111]/15 bg-white px-3.5 py-1.5 text-xs font-semibold text-[#09090B] hover:bg-[#FAFAFA]"
               >
                 <RefreshCw className="h-3.5 w-3.5" />
                 <span className="hidden sm:inline">Refresh</span>
@@ -540,7 +540,7 @@ export default function AdminPage() {
               <button
                 type="button"
                 onClick={handleLogout}
-                className="inline-flex items-center gap-1.5 rounded-full bg-[#0F2230] px-3.5 py-1.5 text-xs font-semibold text-white lg:hidden"
+                className="inline-flex items-center gap-1.5 rounded-full bg-[#09090B] px-3.5 py-1.5 text-xs font-semibold text-white lg:hidden"
               >
                 <LogOut className="h-3.5 w-3.5" />
               </button>
@@ -558,7 +558,7 @@ export default function AdminPage() {
                   type="button"
                   onClick={() => setActiveTab(item.id)}
                   className={`inline-flex shrink-0 items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-bold ${
-                    active ? 'bg-[#0F2230] text-white' : 'bg-[#F1F1F1] text-[#1A3548]'
+                    active ? 'bg-[#09090B] text-white' : 'bg-[#FAFAFA] text-[#111111]'
                   }`}
                 >
                   <Icon className="h-3.5 w-3.5" />
@@ -572,38 +572,38 @@ export default function AdminPage() {
         <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-7 sm:px-8">
           {/* KPI Summary Strip */}
           <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
-            <div className="rounded-2xl border border-[#1A3548]/10 bg-white p-5 shadow-sm">
+            <div className="rounded-2xl border border-[#111111]/10 bg-white p-5 shadow-sm">
               <div className="flex items-center justify-between">
-                <span className="text-xs font-semibold text-[#1A3548]/60">Chat Sessions</span>
-                <MessageSquare className="h-4 w-4 text-[#1A3548]/45" />
+                <span className="text-xs font-semibold text-[#111111]/60">Chat Sessions</span>
+                <MessageSquare className="h-4 w-4 text-[#111111]/45" />
               </div>
-              <p className="mt-2.5 text-3xl font-bold text-[#0F2230]">{sessions.length}</p>
+              <p className="mt-2.5 text-3xl font-bold text-[#09090B]">{sessions.length}</p>
             </div>
 
-            <div className="rounded-2xl border border-[#1A3548]/10 bg-white p-5 shadow-sm">
+            <div className="rounded-2xl border border-[#111111]/10 bg-white p-5 shadow-sm">
               <div className="flex items-center justify-between">
-                <span className="text-xs font-semibold text-[#1A3548]/60">High-Intent Leads</span>
-                <Sparkles className="h-4 w-4 text-[#91C63A]" />
+                <span className="text-xs font-semibold text-[#111111]/60">High-Intent Leads</span>
+                <Sparkles className="h-4 w-4 text-[#2F6BFF]" />
               </div>
               <p className="mt-2.5 text-3xl font-bold text-[#6B9922]">{highIntentCount}</p>
             </div>
 
-            <div className="rounded-2xl border border-[#1A3548]/10 bg-white p-5 shadow-sm">
+            <div className="rounded-2xl border border-[#111111]/10 bg-white p-5 shadow-sm">
               <div className="flex items-center justify-between">
-                <span className="text-xs font-semibold text-[#1A3548]/60">Direct Enquiries</span>
-                <Mail className="h-4 w-4 text-[#1A3548]/45" />
+                <span className="text-xs font-semibold text-[#111111]/60">Direct Enquiries</span>
+                <Mail className="h-4 w-4 text-[#111111]/45" />
               </div>
-              <p className="mt-2.5 text-3xl font-bold text-[#0F2230]">{enquiries.length}</p>
+              <p className="mt-2.5 text-3xl font-bold text-[#09090B]">{enquiries.length}</p>
             </div>
 
-            <div className="rounded-2xl border border-[#1A3548]/10 bg-white p-5 shadow-sm">
+            <div className="rounded-2xl border border-[#111111]/10 bg-white p-5 shadow-sm">
               <div className="flex items-center justify-between">
-                <span className="text-xs font-semibold text-[#1A3548]/60">Ranked Keywords</span>
+                <span className="text-xs font-semibold text-[#111111]/60">Ranked Keywords</span>
                 <TrendingUp className="h-4 w-4 text-[#6B9922]" />
               </div>
-              <p className="mt-2.5 text-3xl font-bold text-[#0F2230]">
+              <p className="mt-2.5 text-3xl font-bold text-[#09090B]">
                 {rankedCount}{' '}
-                <span className="text-sm font-medium text-[#1A3548]/45">/ {ranks.length}</span>
+                <span className="text-sm font-medium text-[#111111]/45">/ {ranks.length}</span>
               </p>
             </div>
           </div>
@@ -619,8 +619,8 @@ export default function AdminPage() {
                     onClick={() => setIntentFilter(level)}
                     className={`rounded-full px-3.5 py-1 text-xs font-semibold transition-colors ${
                       intentFilter === level
-                        ? 'bg-[#0F2230] text-white'
-                        : 'border border-[#1A3548]/12 bg-white text-[#1A3548]/75 hover:bg-[#EEF2F5]'
+                        ? 'bg-[#09090B] text-white'
+                        : 'border border-[#111111]/12 bg-white text-[#111111]/75 hover:bg-[#EEF2F5]'
                     }`}
                   >
                     {level === 'All' ? 'All Intent' : `${level} Intent`}
@@ -629,7 +629,7 @@ export default function AdminPage() {
               </div>
 
               {filteredSessions.length === 0 ? (
-                <div className="rounded-2xl border border-[#1A3548]/10 bg-white p-12 text-center text-sm text-[#1A3548]/60">
+                <div className="rounded-2xl border border-[#111111]/10 bg-white p-12 text-center text-sm text-[#111111]/60">
                   No matching chatbot sessions yet. Conversations on the website automatically appear here with the exact client need and final result.
                 </div>
               ) : (
@@ -638,7 +638,7 @@ export default function AdminPage() {
                   return (
                     <div
                       key={s._id}
-                      className="rounded-2xl border border-[#1A3548]/10 bg-white p-6 shadow-sm transition-shadow hover:shadow-md"
+                      className="rounded-2xl border border-[#111111]/10 bg-white p-6 shadow-sm transition-shadow hover:shadow-md"
                     >
                       <div className="flex flex-wrap items-start justify-between gap-4">
                         <div className="flex-1 space-y-3">
@@ -646,7 +646,7 @@ export default function AdminPage() {
                             <span
                               className={`rounded-full px-2.5 py-0.5 text-[11px] font-bold ${
                                 s.summary?.leadIntent === 'High'
-                                  ? 'bg-[#91C63A]/25 text-[#0F2230]'
+                                  ? 'bg-[#2F6BFF]/25 text-white'
                                   : s.summary?.leadIntent === 'Medium'
                                     ? 'bg-sky-50 text-sky-800'
                                     : 'bg-gray-100 text-gray-700'
@@ -654,31 +654,31 @@ export default function AdminPage() {
                             >
                               {s.summary?.leadIntent || 'Medium'} Intent
                             </span>
-                            <span className="rounded-full bg-[#0F2230] px-2.5 py-0.5 text-[11px] font-semibold text-white">
+                            <span className="rounded-full bg-[#09090B] px-2.5 py-0.5 text-[11px] font-semibold text-white">
                               {s.summary?.recommendedService}
                             </span>
-                            <span className="text-[11px] font-medium text-[#1A3548]/60">
+                            <span className="text-[11px] font-medium text-[#111111]/60">
                               {s.summary?.language} {s.summary?.city ? `• ${s.summary.city}` : ''}
                             </span>
-                            <span className="text-[11px] text-[#1A3548]/45">
+                            <span className="text-[11px] text-[#111111]/45">
                               • {new Date(s.updatedAt).toLocaleString()}
                             </span>
                           </div>
 
                           <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
-                            <div className="rounded-xl bg-[#F7F9FA] p-3.5">
-                              <p className="text-[10px] font-bold uppercase tracking-wider text-[#1A3548]/55">
+                            <div className="rounded-xl bg-[#F5F5F7] p-3.5">
+                              <p className="text-[10px] font-bold uppercase tracking-wider text-[#111111]/55">
                                 Exact Client Need
                               </p>
-                              <p className="mt-1 text-xs font-semibold leading-relaxed text-[#0F2230] sm:text-sm">
+                              <p className="mt-1 text-xs font-semibold leading-relaxed text-[#09090B] sm:text-sm">
                                 {s.summary?.clientNeed}
                               </p>
                             </div>
-                            <div className="rounded-xl bg-[#91C63A]/10 p-3.5">
+                            <div className="rounded-xl bg-[#2F6BFF]/10 p-3.5">
                               <p className="text-[10px] font-bold uppercase tracking-wider text-[#4A6E14]">
                                 Final Result / Outcome
                               </p>
-                              <p className="mt-1 text-xs leading-relaxed text-[#0F2230] sm:text-sm">
+                              <p className="mt-1 text-xs leading-relaxed text-[#09090B] sm:text-sm">
                                 {s.summary?.finalResult}
                               </p>
                             </div>
@@ -689,7 +689,7 @@ export default function AdminPage() {
                           <button
                             type="button"
                             onClick={() => setExpandedSession(isOpen ? null : s._id)}
-                            className="inline-flex items-center gap-1 rounded-full border border-[#1A3548]/15 px-3 py-1.5 text-xs font-semibold text-[#0F2230] hover:bg-[#F7F9FA]"
+                            className="inline-flex items-center gap-1 rounded-full border border-[#111111]/15 px-3 py-1.5 text-xs font-semibold text-[#09090B] hover:bg-[#F5F5F7]"
                           >
                             <span>{isOpen ? 'Hide' : `Chat (${s.messages.length})`}</span>
                             {isOpen ? <ChevronUp className="h-3.5 w-3.5" /> : <ChevronDown className="h-3.5 w-3.5" />}
@@ -706,14 +706,14 @@ export default function AdminPage() {
                       </div>
 
                       {isOpen && (
-                        <div className="mt-4 space-y-2 border-t border-[#1A3548]/10 pt-4">
+                        <div className="mt-4 space-y-2 border-t border-[#111111]/10 pt-4">
                           {s.messages.map((m, idx) => (
                             <div
                               key={idx}
                               className={`rounded-xl px-3.5 py-2 text-xs ${
                                 m.role === 'user'
-                                  ? 'bg-[#0F2230] text-white'
-                                  : 'bg-[#F4F7F9] text-[#0F2230]'
+                                  ? 'bg-[#09090B] text-white'
+                                  : 'bg-[#F4F7F9] text-[#09090B]'
                               }`}
                             >
                               <strong className="mr-1.5 uppercase opacity-70">
@@ -735,7 +735,7 @@ export default function AdminPage() {
           {activeTab === 'enquiries' && (
             <div className="mt-7 space-y-5">
               {/* Filter & Search Management Bar */}
-              <div className="space-y-4 rounded-2xl border border-[#1A3548]/10 bg-white p-5 shadow-sm">
+              <div className="space-y-4 rounded-2xl border border-[#111111]/10 bg-white p-5 shadow-sm">
                 <div className="flex flex-wrap items-center justify-between gap-3">
                   <div className="flex flex-wrap items-center gap-2">
                     {(['All', 'New', 'Contacted', 'In Progress', 'Closed'] as const).map((status) => {
@@ -751,14 +751,14 @@ export default function AdminPage() {
                           onClick={() => setEnquiryStatusFilter(status)}
                           className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-semibold transition-colors ${
                             active
-                              ? 'bg-[#0F2230] text-white'
-                              : 'border border-[#1A3548]/12 bg-[#F7F9FA] text-[#1A3548]/80 hover:bg-[#EEF2F5]'
+                              ? 'bg-[#09090B] text-white'
+                              : 'border border-[#111111]/12 bg-[#F5F5F7] text-[#111111]/80 hover:bg-[#EEF2F5]'
                           }`}
                         >
                           <span>{status === 'All' ? 'All Leads' : status}</span>
                           <span
                             className={`rounded-full px-1.5 py-0.5 text-[10px] font-bold ${
-                              active ? 'bg-white/15 text-white' : 'bg-white text-[#1A3548]/70'
+                              active ? 'bg-white/15 text-white' : 'bg-white text-[#111111]/70'
                             }`}
                           >
                             {count}
@@ -773,7 +773,7 @@ export default function AdminPage() {
                       <button
                         type="button"
                         onClick={resetEnquiryFilters}
-                        className="inline-flex items-center gap-1.5 rounded-full border border-[#1A3548]/15 px-3 py-1.5 text-xs font-semibold text-[#1A3548]/75 hover:bg-[#F7F9FA]"
+                        className="inline-flex items-center gap-1.5 rounded-full border border-[#111111]/15 px-3 py-1.5 text-xs font-semibold text-[#111111]/75 hover:bg-[#F5F5F7]"
                       >
                         <RotateCcw className="h-3.5 w-3.5" />
                         <span>Reset</span>
@@ -783,7 +783,7 @@ export default function AdminPage() {
                       type="button"
                       onClick={handleExportEnquiriesCsv}
                       disabled={filteredEnquiries.length === 0}
-                      className="inline-flex items-center gap-1.5 rounded-full bg-[#91C63A] px-3.5 py-1.5 text-xs font-bold text-[#0F2230] shadow-sm transition-transform hover:-translate-y-0.5 disabled:opacity-50"
+                      className="inline-flex items-center gap-1.5 rounded-full bg-[#2F6BFF] px-3.5 py-1.5 text-xs font-bold text-white shadow-sm transition-transform hover:-translate-y-0.5 disabled:opacity-50"
                     >
                       <Download className="h-3.5 w-3.5" />
                       <span>Export CSV</span>
@@ -791,22 +791,22 @@ export default function AdminPage() {
                   </div>
                 </div>
 
-                <div className="grid grid-cols-1 gap-3 border-t border-[#1A3548]/10 pt-4 sm:grid-cols-2 lg:grid-cols-5">
+                <div className="grid grid-cols-1 gap-3 border-t border-[#111111]/10 pt-4 sm:grid-cols-2 lg:grid-cols-5">
                   <div className="relative lg:col-span-2">
-                    <Search className="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-[#1A3548]/45" />
+                    <Search className="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-[#111111]/45" />
                     <input
                       type="text"
                       value={searchQuery}
                       onChange={(e) => setSearchQuery(e.target.value)}
                       placeholder="Search name, email, phone, website, city, message..."
-                      className="w-full rounded-xl border border-[#1A3548]/15 bg-[#F7F9FA] py-2 pl-8 pr-8 text-xs text-[#0F2230] outline-none focus:border-[#91C63A] focus:bg-white"
+                      className="w-full rounded-xl border border-[#111111]/15 bg-[#F5F5F7] py-2 pl-8 pr-8 text-xs text-[#09090B] outline-none focus:border-[#2F6BFF] focus:bg-white"
                     />
                     {searchQuery && (
                       <button
                         type="button"
                         onClick={() => setSearchQuery('')}
                         aria-label="Clear search"
-                        className="absolute right-2.5 top-1/2 -translate-y-1/2 rounded-full p-0.5 text-[#1A3548]/50 hover:bg-[#1A3548]/10"
+                        className="absolute right-2.5 top-1/2 -translate-y-1/2 rounded-full p-0.5 text-[#111111]/50 hover:bg-[#111111]/10"
                       >
                         <X className="h-3 w-3" />
                       </button>
@@ -814,12 +814,12 @@ export default function AdminPage() {
                   </div>
 
                   <div className="relative">
-                    <Filter className="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-[#1A3548]/45" />
+                    <Filter className="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-[#111111]/45" />
                     <select
                       aria-label="Filter by service type"
                       value={enquiryServiceFilter}
                       onChange={(e) => setEnquiryServiceFilter(e.target.value)}
-                      className="w-full rounded-xl border border-[#1A3548]/15 bg-[#F7F9FA] py-2 pl-8 pr-3 text-xs font-medium text-[#0F2230] outline-none focus:border-[#91C63A] focus:bg-white"
+                      className="w-full rounded-xl border border-[#111111]/15 bg-[#F5F5F7] py-2 pl-8 pr-3 text-xs font-medium text-[#09090B] outline-none focus:border-[#2F6BFF] focus:bg-white"
                     >
                       <option value="All">All Services</option>
                       {serviceOptions.map((srv) => (
@@ -837,7 +837,7 @@ export default function AdminPage() {
                       onChange={(e) =>
                         setEnquirySourceFilter(e.target.value as 'All' | 'contact-form' | 'chatbot')
                       }
-                      className="w-full rounded-xl border border-[#1A3548]/15 bg-[#F7F9FA] px-3 py-2 text-xs font-medium text-[#0F2230] outline-none focus:border-[#91C63A] focus:bg-white"
+                      className="w-full rounded-xl border border-[#111111]/15 bg-[#F5F5F7] px-3 py-2 text-xs font-medium text-[#09090B] outline-none focus:border-[#2F6BFF] focus:bg-white"
                     >
                       <option value="All">All Sources</option>
                       <option value="contact-form">Contact Form</option>
@@ -852,7 +852,7 @@ export default function AdminPage() {
                       onChange={(e) =>
                         setEnquiryDateFilter(e.target.value as 'all' | 'today' | '7d' | '30d')
                       }
-                      className="w-full rounded-xl border border-[#1A3548]/15 bg-[#F7F9FA] px-3 py-2 text-xs font-medium text-[#0F2230] outline-none focus:border-[#91C63A] focus:bg-white"
+                      className="w-full rounded-xl border border-[#111111]/15 bg-[#F5F5F7] px-3 py-2 text-xs font-medium text-[#09090B] outline-none focus:border-[#2F6BFF] focus:bg-white"
                     >
                       <option value="all">All Time</option>
                       <option value="today">Last 24h</option>
@@ -863,7 +863,7 @@ export default function AdminPage() {
                       aria-label="Sort enquiries"
                       value={enquirySort}
                       onChange={(e) => setEnquirySort(e.target.value as 'newest' | 'oldest')}
-                      className="w-full rounded-xl border border-[#1A3548]/15 bg-[#F7F9FA] px-3 py-2 text-xs font-medium text-[#0F2230] outline-none focus:border-[#91C63A] focus:bg-white"
+                      className="w-full rounded-xl border border-[#111111]/15 bg-[#F5F5F7] px-3 py-2 text-xs font-medium text-[#09090B] outline-none focus:border-[#2F6BFF] focus:bg-white"
                     >
                       <option value="newest">Newest</option>
                       <option value="oldest">Oldest</option>
@@ -871,16 +871,16 @@ export default function AdminPage() {
                   </div>
                 </div>
 
-                <p className="text-[11px] font-medium text-[#1A3548]/55">
-                  Showing <strong className="text-[#0F2230]">{filteredEnquiries.length}</strong> of{' '}
-                  <strong className="text-[#0F2230]">{enquiries.length}</strong> enquiries
+                <p className="text-[11px] font-medium text-[#111111]/55">
+                  Showing <strong className="text-[#09090B]">{filteredEnquiries.length}</strong> of{' '}
+                  <strong className="text-[#09090B]">{enquiries.length}</strong> enquiries
                 </p>
               </div>
 
               {/* Enquiry Cards Grid */}
               <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
                 {filteredEnquiries.length === 0 ? (
-                  <div className="col-span-full rounded-2xl border border-[#1A3548]/10 bg-white p-12 text-center text-sm text-[#1A3548]/60">
+                  <div className="col-span-full rounded-2xl border border-[#111111]/10 bg-white p-12 text-center text-sm text-[#111111]/60">
                     {enquiries.length === 0
                       ? 'No enquiries submitted yet. Submissions from the website contact form will appear here.'
                       : 'No enquiries match your current search or filters.'}
@@ -896,15 +896,15 @@ export default function AdminPage() {
                     return (
                       <div
                         key={e._id}
-                        className="flex flex-col justify-between rounded-2xl border border-[#1A3548]/10 bg-white p-6 shadow-sm transition-shadow hover:shadow-md"
+                        className="flex flex-col justify-between rounded-2xl border border-[#111111]/10 bg-white p-6 shadow-sm transition-shadow hover:shadow-md"
                       >
                         <div>
                           <div className="flex flex-wrap items-start justify-between gap-2">
                             <div className="flex flex-wrap items-center gap-2">
-                              <span className="rounded-full bg-[#91C63A]/20 px-2.5 py-0.5 text-[11px] font-bold text-[#0F2230]">
+                              <span className="rounded-full bg-[#2F6BFF]/20 px-2.5 py-0.5 text-[11px] font-bold text-white">
                                 {e.serviceType}
                               </span>
-                              <span className="rounded-full bg-[#EEF2F5] px-2.5 py-0.5 text-[11px] font-semibold text-[#1A3548]/75">
+                              <span className="rounded-full bg-[#EEF2F5] px-2.5 py-0.5 text-[11px] font-semibold text-[#111111]/75">
                                 {e.source === 'chatbot' ? 'AI Chatbot' : 'Contact Form'}
                               </span>
                             </div>
@@ -923,7 +923,7 @@ export default function AdminPage() {
                                     : currentStatus === 'Contacted'
                                       ? 'border-amber-200 bg-amber-50 text-amber-800'
                                       : currentStatus === 'In Progress'
-                                        ? 'border-[#91C63A]/40 bg-[#91C63A]/20 text-[#0F2230]'
+                                        ? 'border-[#2F6BFF]/40 bg-[#2F6BFF]/20 text-white'
                                         : 'border-gray-200 bg-gray-100 text-gray-700'
                                 }`}
                               >
@@ -943,35 +943,35 @@ export default function AdminPage() {
                             </div>
                           </div>
 
-                          <h3 className="mt-3 text-base font-bold text-[#0F2230]">{e.name}</h3>
+                          <h3 className="mt-3 text-base font-bold text-[#09090B]">{e.name}</h3>
 
-                          <div className="mt-2.5 space-y-1.5 text-xs text-[#1A3548]/80">
+                          <div className="mt-2.5 space-y-1.5 text-xs text-[#111111]/80">
                             <p className="flex items-center gap-2">
-                              <Mail className="h-3.5 w-3.5 shrink-0 text-[#1A3548]/45" />
+                              <Mail className="h-3.5 w-3.5 shrink-0 text-[#111111]/45" />
                               <a href={`mailto:${e.email}`} className="font-medium underline hover:text-[#6B9922]">
                                 {e.email}
                               </a>
                             </p>
                             {e.phone && (
                               <p className="flex items-center gap-2">
-                                <Phone className="h-3.5 w-3.5 shrink-0 text-[#1A3548]/45" />
+                                <Phone className="h-3.5 w-3.5 shrink-0 text-[#111111]/45" />
                                 <a href={`tel:${e.phone}`} className="font-medium hover:text-[#6B9922]">
                                   {e.phone}
                                 </a>
                               </p>
                             )}
                             <p className="flex items-center gap-2">
-                              <MapPin className="h-3.5 w-3.5 shrink-0 text-[#1A3548]/45" />
+                              <MapPin className="h-3.5 w-3.5 shrink-0 text-[#111111]/45" />
                               <span>{e.city}</span>
                             </p>
                             {websiteHref && (
                               <p className="flex items-center gap-2">
-                                <Globe className="h-3.5 w-3.5 shrink-0 text-[#1A3548]/45" />
+                                <Globe className="h-3.5 w-3.5 shrink-0 text-[#111111]/45" />
                                 <a
                                   href={websiteHref}
                                   target="_blank"
                                   rel="noopener noreferrer"
-                                  className="inline-flex items-center gap-1 truncate font-medium text-[#1A3548] underline hover:text-[#6B9922]"
+                                  className="inline-flex items-center gap-1 truncate font-medium text-[#111111] underline hover:text-[#6B9922]"
                                 >
                                   <span className="truncate">{e.website}</span>
                                   <ExternalLink className="h-3 w-3 shrink-0" />
@@ -981,13 +981,13 @@ export default function AdminPage() {
                           </div>
 
                           {e.message && (
-                            <p className="mt-3.5 whitespace-pre-line rounded-xl bg-[#F7F9FA] p-3.5 text-xs leading-relaxed text-[#1A3548]/85">
+                            <p className="mt-3.5 whitespace-pre-line rounded-xl bg-[#F5F5F7] p-3.5 text-xs leading-relaxed text-[#111111]/85">
                               {e.message}
                             </p>
                           )}
                         </div>
 
-                        <p className="mt-4 border-t border-[#1A3548]/10 pt-3 text-[11px] font-medium text-[#1A3548]/50">
+                        <p className="mt-4 border-t border-[#111111]/10 pt-3 text-[11px] font-medium text-[#111111]/50">
                           Submitted {new Date(e.createdAt).toLocaleString()}
                         </p>
                       </div>
@@ -1001,13 +1001,13 @@ export default function AdminPage() {
           {/* Tab 3: Google Page Rankings */}
           {activeTab === 'ranks' && (
             <div className="mt-7 space-y-5">
-              <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-[#1A3548]/10 bg-white p-6 shadow-sm">
+              <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-[#111111]/10 bg-white p-6 shadow-sm">
                 <div className="max-w-lg">
-                  <h3 className="flex items-center gap-2 text-base font-bold text-[#0F2230]">
+                  <h3 className="flex items-center gap-2 text-base font-bold text-[#09090B]">
                     <Globe className="h-4 w-4 text-[#6B9922]" />
                     <span>Live Google Page Rank Tracker ({data?.domain})</span>
                   </h3>
-                  <p className="mt-1 text-xs text-[#1A3548]/65">
+                  <p className="mt-1 text-xs text-[#111111]/65">
                     Checks live Google Search results to identify which page on your domain ranks and its exact position.
                   </p>
                 </div>
@@ -1018,13 +1018,13 @@ export default function AdminPage() {
                     value={customKeyword}
                     onChange={(e) => setCustomKeyword(e.target.value)}
                     placeholder="Custom keywords (comma-separated)..."
-                    className="w-64 rounded-full border border-[#1A3548]/15 bg-[#F7F9FA] px-4 py-2 text-xs text-[#0F2230] outline-none focus:border-[#91C63A]"
+                    className="w-64 rounded-full border border-[#111111]/15 bg-[#F5F5F7] px-4 py-2 text-xs text-[#09090B] outline-none focus:border-[#2F6BFF]"
                   />
                   <button
                     type="button"
                     onClick={handleCheckRanks}
                     disabled={checkingRanks}
-                    className="inline-flex items-center gap-2 rounded-full bg-[#91C63A] px-5 py-2 text-xs font-extrabold text-[#0F2230] shadow-sm transition-transform hover:-translate-y-0.5 disabled:opacity-60"
+                    className="inline-flex items-center gap-2 rounded-full bg-[#2F6BFF] px-5 py-2 text-xs font-extrabold text-white shadow-sm transition-transform hover:-translate-y-0.5 disabled:opacity-60"
                   >
                     <Search className="h-3.5 w-3.5" />
                     <span>{checkingRanks ? 'Checking Google...' : 'Run Live Rank Check'}</span>
@@ -1038,9 +1038,9 @@ export default function AdminPage() {
                 </div>
               )}
 
-              <div className="overflow-hidden rounded-2xl border border-[#1A3548]/10 bg-white shadow-sm">
+              <div className="overflow-hidden rounded-2xl border border-[#111111]/10 bg-white shadow-sm">
                 <table className="w-full text-left text-xs sm:text-sm">
-                  <thead className="border-b border-[#1A3548]/10 bg-[#F7F9FA] text-[11px] uppercase tracking-wider text-[#1A3548]/60">
+                  <thead className="border-b border-[#111111]/10 bg-[#F5F5F7] text-[11px] uppercase tracking-wider text-[#111111]/60">
                     <tr>
                       <th className="px-5 py-3.5">Keyword</th>
                       <th className="px-5 py-3.5">Google Rank</th>
@@ -1048,20 +1048,20 @@ export default function AdminPage() {
                       <th className="px-5 py-3.5">Last Checked</th>
                     </tr>
                   </thead>
-                  <tbody className="divide-y divide-[#1A3548]/10">
+                  <tbody className="divide-y divide-[#111111]/10">
                     {ranks.length === 0 ? (
                       <tr>
-                        <td colSpan={4} className="px-5 py-10 text-center text-xs text-[#1A3548]/60">
+                        <td colSpan={4} className="px-5 py-10 text-center text-xs text-[#111111]/60">
                           No Google rank checks run yet. Click &ldquo;Run Live Rank Check&rdquo; above.
                         </td>
                       </tr>
                     ) : (
                       ranks.map((r) => (
-                        <tr key={r._id} className="hover:bg-[#F7F9FA]/70">
-                          <td className="px-5 py-4 font-semibold text-[#0F2230]">{r.keyword}</td>
+                        <tr key={r._id} className="hover:bg-[#F5F5F7]/70">
+                          <td className="px-5 py-4 font-semibold text-[#09090B]">{r.keyword}</td>
                           <td className="px-5 py-4">
                             {r.position !== null ? (
-                              <span className="rounded-full bg-[#91C63A]/25 px-3 py-1 text-xs font-bold text-[#0F2230]">
+                              <span className="rounded-full bg-[#2F6BFF]/25 px-3 py-1 text-xs font-bold text-white">
                                 #{r.position}
                               </span>
                             ) : (
@@ -1076,16 +1076,16 @@ export default function AdminPage() {
                                 href={r.rankedUrl}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="inline-flex items-center gap-1 font-medium text-[#1A3548] underline hover:text-[#6B9922]"
+                                className="inline-flex items-center gap-1 font-medium text-[#111111] underline hover:text-[#6B9922]"
                               >
                                 <span>{r.pagePath}</span>
                                 <ExternalLink className="h-3 w-3" />
                               </a>
                             ) : (
-                              <span className="text-[#1A3548]/50">{r.pagePath}</span>
+                              <span className="text-[#111111]/50">{r.pagePath}</span>
                             )}
                           </td>
-                          <td className="px-5 py-4 text-xs text-[#1A3548]/60">
+                          <td className="px-5 py-4 text-xs text-[#111111]/60">
                             {new Date(r.checkedAt).toLocaleString()}
                           </td>
                         </tr>

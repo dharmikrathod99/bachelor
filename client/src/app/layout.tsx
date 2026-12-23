@@ -1,9 +1,10 @@
 import type { Metadata } from 'next'
-import { Bricolage_Grotesque, Plus_Jakarta_Sans } from 'next/font/google'
+import { Bricolage_Grotesque, Plus_Jakarta_Sans, Inter } from 'next/font/google'
 import './globals.css'
 import Navbar from '@/components/layout/Navbar'
 import Footer from '@/components/layout/Footer'
 import LenisProvider from '@/components/layout/LenisProvider'
+import JsonLd from '@/components/seo/JsonLd'
 import { siteConfig } from '@/content/site'
 
 const bricolage = Bricolage_Grotesque({
@@ -18,74 +19,128 @@ const jakarta = Plus_Jakarta_Sans({
   display: 'swap',
 })
 
+const inter = Inter({
+  subsets: ['latin'],
+  weight: ['200', '500', '600', '700'],
+  variable: '--font-bunto-inter',
+  display: 'swap',
+})
+
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.brand.url),
   title: {
-    default: 'Ranu Patel Web Expert | Local SEO, Website Strategy & GBP Consultant',
-    template: '%s | Ranu Patel Web Expert',
+    default: 'Bachelor Info Tech | Web Development & AI Automation Agency',
+    template: '%s | Bachelor Info Tech',
   },
   description:
-    '16+ years helping consultants, doctors, lawyers, CA firms, manufacturers and service businesses in India and internationally improve visibility and get more enquiries.',
+    'Bachelor Info Tech is a web development and AI automation agency in India building custom websites, React.js & Next.js web apps, AI agents, voice AI, and CRM software.',
+  keywords: [
+    'Web Development Agency',
+    'Custom Web Development Services',
+    'AI Automation Agency',
+    'AI Automation Services',
+    'Full-Stack Web Development',
+    'Custom Software Development',
+    'React.js Development',
+    'Next.js Development',
+    'Node.js Development',
+    'AI Agent Development',
+    'AI Voice Agent Development',
+    'Business Process Automation',
+    'CRM Development',
+    'API Integration Services',
+    'Technical SEO Services',
+    'Web Development Company in India',
+    'AI Automation Company in India',
+    'Web Development Agency in Ahmedabad',
+  ],
+  authors: [{ name: 'Bachelor Info Tech', url: siteConfig.brand.url }],
+  creator: 'Bachelor Info Tech',
+  publisher: 'Bachelor Info Tech',
   alternates: {
     canonical: '/',
+  },
+  verification: {
+    // TODO: replace with your real Google Search Console & Bing Webmaster verification tokens
+    google: 'TODO_GOOGLE_SEARCH_CONSOLE_VERIFICATION_CODE',
+    other: {
+      'msvalidate.01': 'TODO_BING_WEBMASTER_VERIFICATION_CODE',
+    },
   },
   openGraph: {
     type: 'website',
     locale: 'en_IN',
     url: siteConfig.brand.url,
     siteName: siteConfig.brand.name,
-    title: 'Ranu Patel Web Expert | Local SEO, Website Strategy & GBP Consultant',
+    title: 'Bachelor Info Tech | Web Development & AI Automation Agency',
     description:
-      'Easier to find. Easier to trust. Easier to choose. Local SEO, Google Business Profile, and Website Strategy for service businesses.',
+      'Custom website development, full-stack React.js & Next.js web apps, AI agents, voice AI, and CRM automation for businesses in India and worldwide.',
     images: [
       {
-        url: '/images/founder.png',
-        width: 800,
-        height: 800,
-        alt: 'Ranu Patel — Local SEO & Website Strategy Expert',
+        url: '/images/founder.jpg',
+        width: 1200,
+        height: 630,
+        alt: 'Bachelor Info Tech — Web Development and AI Automation Agency',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Ranu Patel Web Expert | Local SEO & Website Strategy',
+    title: 'Bachelor Info Tech | Web Development & AI Automation Agency',
     description:
-      'Easier to find. Easier to trust. Easier to choose. 16+ years helping service businesses get more enquiries.',
-    images: ['/images/founder.png'],
+      'Custom website development, full-stack React.js & Next.js web apps, AI agents, voice AI, and CRM automation.',
+    images: ['/images/founder.jpg'],
   },
   robots: {
     index: true,
     follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+      'max-video-preview': -1,
+    },
   },
 }
 
-const jsonLd = [
+const homeJsonLd = [
   {
     '@context': 'https://schema.org',
-    '@type': ['LocalBusiness', 'ProfessionalService'],
+    '@type': ['ProfessionalService', 'Organization'],
     name: siteConfig.brand.name,
     url: siteConfig.brand.url,
     email: siteConfig.brand.email,
-    image: `${siteConfig.brand.url}/images/founder.png`,
-    description: siteConfig.hero.subtext,
+    image: `${siteConfig.brand.url}/images/founder.jpg`,
+    description:
+      'Bachelor Info Tech is a web development and AI automation agency building custom websites, full-stack web applications, AI agents, voice AI, and CRM solutions for businesses in India and internationally.',
     address: {
       '@type': 'PostalAddress',
       addressLocality: 'Ahmedabad',
-      addressRegion: 'Gujarat',
       addressCountry: 'IN',
     },
     areaServed: ['India', 'United States', 'United Kingdom', 'Canada', 'Australia', 'UAE'],
-  },
-  {
-    '@context': 'https://schema.org',
-    '@type': 'Person',
-    name: 'Ranu Patel',
-    jobTitle: 'Local SEO, Website Strategy & Google Business Profile Expert',
-    url: siteConfig.brand.url,
-    worksFor: {
-      '@type': 'Organization',
-      name: siteConfig.brand.name,
-    },
+    sameAs: [
+      siteConfig.brand.social.github,
+      siteConfig.brand.social.linkedin,
+      siteConfig.brand.social.x,
+    ],
+    knowsAbout: [
+      'Custom Website Development',
+      'Full-Stack Web Development',
+      'React.js',
+      'Next.js',
+      'Node.js',
+      'Express.js',
+      'MongoDB',
+      'PostgreSQL',
+      'AI Business Automation',
+      'AI Agent Development',
+      'AI Voice Calling Solutions',
+      'CRM Development',
+      'API Integrations',
+      'Technical SEO',
+    ],
   },
   {
     '@context': 'https://schema.org',
@@ -107,15 +162,12 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className={`${bricolage.variable} ${jakarta.variable}`} suppressHydrationWarning>
+    <html lang="en" className={`${bricolage.variable} ${jakarta.variable} ${inter.variable}`} suppressHydrationWarning>
       <body
         suppressHydrationWarning
-        className="bg-[#F1F1F1] text-[#1A3548] antialiased selection:bg-[#91C63A] selection:text-[#0F2230]"
+        className="bg-[#F9F2E9] text-[#3E3A3C] antialiased selection:bg-[#3E3A3C] selection:text-[#F9F2E9]"
       >
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-        />
+        <JsonLd data={homeJsonLd} />
         <LenisProvider>
           <Navbar />
           <main>{children}</main>

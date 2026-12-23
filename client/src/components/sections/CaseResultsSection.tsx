@@ -1,104 +1,73 @@
 'use client'
 
-import { ArrowRight, TrendingUp } from 'lucide-react'
-import { CountingNumber } from '@animate-ui/react/primitives/texts/counting-number'
-import { Effect } from '@animate-ui/react/primitives/effects/effect'
+import { useState } from 'react'
+import Link from 'next/link'
+import { ArrowUpRight } from 'lucide-react'
+import GradientCarousel, { type GradientCarouselCard } from '@/components/reactbits/GradientCarousel'
 import { siteConfig } from '@/content/site'
 
-function AnimatedMetric({ metric }: { metric: string }) {
-  if (metric === '+25%') {
-    return (
-      <>
-        +<CountingNumber number={25} inView inViewOnce />%
-      </>
-    )
-  }
-  if (metric === 'Top 3') {
-    return (
-      <>
-        Top <CountingNumber number={3} inView inViewOnce />
-      </>
-    )
-  }
-  if (metric === '+15%') {
-    return (
-      <>
-        +<CountingNumber number={15} inView inViewOnce />%
-      </>
-    )
-  }
-  return <>{metric}</>
-}
+const WORK_CARDS: GradientCarouselCard[] = [
+  {
+    project: siteConfig.projects[0],
+    color: '#22d3ee',
+    btnText: '#3E3A3C',
+    videoUrl: '/projects/videos/pr1.mp4',
+  },
+  {
+    project: siteConfig.projects[1],
+    color: '#ec4899',
+    btnText: '#F9F2E9',
+    videoUrl: '/projects/videos/pr1.mp4',
+  },
+  {
+    project: siteConfig.projects[2],
+    color: '#a3e635',
+    btnText: '#3E3A3C',
+    videoUrl: '/projects/videos/pr1.mp4',
+  },
+]
 
 export default function CaseResultsSection() {
+  const [activeIndex, setActiveIndex] = useState(0)
+  const activeColor = WORK_CARDS[activeIndex]?.color ?? '#22d3ee'
+
   return (
-    <section id="case-results" className="relative z-10 -mt-8 rounded-t-[36px] bg-[#F1F1F1] pb-24 pt-16 sm:rounded-t-[48px] sm:pb-32 sm:pt-24">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <Effect inView inViewOnce fade slide={{ direction: 'up', offset: 16 }}>
-          <div className="mx-auto max-w-2xl text-center">
-            <h2 className="font-heading text-2xl font-extrabold tracking-tight text-[#1A3548] sm:text-4xl">
-              {siteConfig.caseResults.title}
-            </h2>
-            <p className="mt-3 text-sm text-[#1A3548]/75 sm:text-base">
-              {siteConfig.caseResults.subtitle}
-            </p>
-          </div>
-        </Effect>
+    <section
+      id="projects"
+      className="relative z-40 -mt-10 overflow-hidden rounded-t-[40px] border-t border-[#E6D9D2] bg-[#F5E6D9] pb-24 pt-16 text-[#3E3A3C] shadow-[0_-18px_45px_rgba(120,96,86,0.08)] sm:rounded-t-[56px] sm:pb-28 sm:pt-20"
+    >
+      {/* Dynamic Background Tint driven by the active carousel card */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 transition-all duration-700 ease-out"
+        style={{
+          background: `radial-gradient(ellipse 65% 55% at 50% 55%, ${activeColor}32 0%, transparent 72%)`,
+        }}
+      />
 
-        <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-3">
-          {siteConfig.caseResults.items.map((item, idx) => (
-            <Effect
-              key={item.client}
-              inView
-              inViewOnce
-              fade
-              slide={{ direction: 'up', offset: 20 }}
-              delay={idx * 0.08}
-            >
-              <article className="flex h-full flex-col justify-between rounded-2xl border border-[#1A3548]/10 bg-white p-7 shadow-sm">
-                <div>
-                  <div className="flex items-center gap-3">
-                    <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#91C63A] text-[#0F2230]">
-                      <TrendingUp className="h-5 w-5" />
-                    </span>
-                    <span className="font-heading text-base font-bold text-[#1A3548]">
-                      {item.client}
-                    </span>
-                  </div>
-
-                  <div className="mt-5 font-heading text-3xl font-extrabold tracking-tight text-[#1A3548] sm:text-4xl">
-                    <AnimatedMetric metric={item.metric} />{' '}
-                    <span className="text-base font-bold text-[#1A3548]/75">{item.unit}</span>
-                  </div>
-
-                  <p className="mt-3 text-sm leading-relaxed text-[#1A3548]/75">
-                    {item.detail}
-                  </p>
-                </div>
-
-                <div className="mt-5 border-t border-[#1A3548]/10 pt-4">
-                  <span className="inline-block rounded-lg bg-[#91C63A]/20 px-3 py-1 text-xs font-bold text-[#1A3548]">
-                    {item.badge}
-                  </span>
-                </div>
-              </article>
-            </Effect>
-          ))}
+      <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="flex flex-col items-center gap-3 border-b border-[#E6D9D2] pb-6 text-center">
+          <h2 className="font-heading text-3xl font-black tracking-tight text-[#3E3A3C] sm:text-4xl">
+            Our Work
+          </h2>
+          <p className="max-w-2xl text-sm font-semibold text-[#716D71] sm:text-base">
+            Full-stack web applications, AI workflows, and SEO-first websites engineered with React, Next.js, Node.js, MongoDB, and PostgreSQL.
+          </p>
+          <Link
+            href="/projects"
+            className="inline-flex min-h-[44px] items-center gap-1.5 text-sm font-black text-[#3E3A3C] hover:text-[#ec4899]"
+          >
+            <span>Explore All Work</span>
+            <ArrowUpRight className="h-4 w-4" />
+          </Link>
         </div>
 
-        <div className="mt-10 flex flex-col items-center gap-3 text-center">
-          <a
-            href={siteConfig.brand.portfolioUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-xl border border-[#1A3548]/25 bg-white px-6 py-3 text-sm font-bold text-[#1A3548] transition-colors hover:border-[#1A3548] hover:bg-[#1A3548] hover:text-[#F1F1F1]"
-          >
-            <span>View Case Studies</span>
-            <ArrowRight className="h-4 w-4" />
-          </a>
-          <p className="text-xs font-medium text-[#1A3548]/65">
-            * {siteConfig.caseResults.disclaimer}
-          </p>
+        <div className="mt-8">
+          <GradientCarousel
+            cards={WORK_CARDS}
+            activeIndex={activeIndex}
+            onChange={setActiveIndex}
+          />
         </div>
       </div>
     </section>

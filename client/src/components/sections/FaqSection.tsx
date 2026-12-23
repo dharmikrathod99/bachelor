@@ -9,12 +9,12 @@ export default function FaqSection() {
   const [openIndex, setOpenIndex] = useState<number | null>(0)
 
   return (
-    <section id="faq" className="relative z-40 -mt-10 rounded-t-[40px] bg-white pb-24 pt-16 text-[#0F2230] shadow-[0_-18px_45px_rgba(5,7,15,0.08)] sm:rounded-t-[56px] sm:pb-28 sm:pt-20">
+    <section id="faq" className="relative z-40 -mt-10 rounded-t-[40px] bg-[#F9F2E9] pb-24 pt-16 text-[#3E3A3C] shadow-[0_-18px_45px_rgba(5,7,15,0.08)] sm:rounded-t-[56px] sm:pb-28 sm:pt-20">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <IndustrySectionHeader
-          eyebrowTitle="Frequently Asked Questions"
-          headline="Clear Answers Before We Start"
-          subtitle="Everything you need to know about timelines, deliverables, and how we measure enquiry growth."
+          eyebrowTitle="FAQ"
+          headline="Frequently Asked Questions About Our Technology Services"
+          subtitle="Clear answers on custom websites, full-stack web applications, AI automation, AI voice calling, CRM development, and starting a project."
         />
 
         <div className="mt-10 space-y-3">
@@ -26,7 +26,7 @@ export default function FaqSection() {
             return (
               <div
                 key={faq.question}
-                className="overflow-hidden rounded-2xl border border-[#1A3548]/12 bg-white shadow-sm"
+                className="overflow-hidden rounded-2xl border border-[#E6D9D2] bg-[#F9F2E9] shadow-sm"
               >
                 <h3>
                   <button
@@ -35,11 +35,11 @@ export default function FaqSection() {
                     aria-expanded={isOpen}
                     aria-controls={panelId}
                     onClick={() => setOpenIndex(isOpen ? null : idx)}
-                    className="flex w-full items-center justify-between gap-4 px-6 py-5 text-left font-heading text-base font-bold text-[#1A3548] transition-colors hover:bg-[#1A3548]/[0.03] sm:text-lg"
+                    className="flex w-full items-center justify-between gap-4 px-6 py-5 text-left font-heading text-base font-bold text-[#3E3A3C] transition-colors hover:bg-[#3E3A3C]/[0.03] sm:text-lg"
                   >
                     <span>{faq.question}</span>
                     <ChevronDown
-                      className={`h-5 w-5 shrink-0 text-[#1A3548] transition-transform duration-300 ${
+                      className={`h-5 w-5 shrink-0 text-[#3E3A3C] transition-transform duration-300 ${
                         isOpen ? 'rotate-180' : ''
                       }`}
                     />
@@ -50,7 +50,7 @@ export default function FaqSection() {
                   role="region"
                   aria-labelledby={triggerId}
                   hidden={!isOpen}
-                  className="border-t border-[#1A3548]/10 px-6 py-4 text-sm leading-relaxed text-[#1A3548]/80 sm:text-base"
+                  className="border-t border-[#E6D9D2] px-6 py-4 text-sm leading-relaxed text-[#3E3A3C]/80 sm:text-base"
                 >
                   {faq.answer}
                 </div>

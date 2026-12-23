@@ -1,9 +1,9 @@
 export const DEFAULT_TRACKED_KEYWORDS = [
-  'Ranu Patel Web Expert',
-  'Local SEO consultant Ahmedabad',
-  'Google Business Profile expert India',
-  'Website strategy consultant',
-  'AI search visibility consultant',
+  'Bachelor full-stack developer',
+  'React developer portfolio',
+  'Next.js developer India',
+  'Node.js MongoDB developer',
+  'MERN stack freelance web developer',
 ]
 
 export interface GoogleRankResult {

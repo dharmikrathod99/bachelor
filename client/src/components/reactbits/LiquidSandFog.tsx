@@ -187,7 +187,7 @@ void main() {
   // Heavy, solid opaque core fading into rich navy edge
   float a = smoothstep(0.02, 0.32, density) * 0.96;
   float coreFactor = smoothstep(0.22, 0.72, density);
-  vec3 outerNavy = vec3(0.10, 0.21, 0.28); // #1A3548
+  vec3 outerNavy = vec3(0.10, 0.21, 0.28); // #111111
   vec3 deepCore = vec3(0.02, 0.05, 0.08);  // heavy dark core
   vec3 col = mix(outerNavy, deepCore, coreFactor);
   fragColor = vec4(col * a, a);
@@ -368,7 +368,6 @@ export default function LiquidSandFog() {
     }
 
     const pointer = { x: 0.5, y: 0.5, moved: false }
-    let colorToggle = 0
 
     const onPointerMove = (e: PointerEvent | MouseEvent) => {
       if (e.clientY < 76) return
