@@ -11,19 +11,19 @@ const WORK_CARDS: GradientCarouselCard[] = [
     project: siteConfig.projects[0],
     color: '#22d3ee',
     btnText: '#3E3A3C',
-    videoUrl: '/projects/videos/pr1.mp4',
+    videoUrl: '/images/projects/videos/pr1.mp4',
   },
   {
     project: siteConfig.projects[1],
     color: '#ec4899',
     btnText: '#F9F2E9',
-    videoUrl: '/projects/videos/pr1.mp4',
+    videoUrl: '/images/projects/videos/pr1.mp4',
   },
   {
     project: siteConfig.projects[2],
     color: '#a3e635',
     btnText: '#3E3A3C',
-    videoUrl: '/projects/videos/pr1.mp4',
+    videoUrl: '/images/projects/videos/pr1.mp4',
   },
 ]
 
