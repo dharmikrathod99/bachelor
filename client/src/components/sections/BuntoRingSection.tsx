@@ -729,12 +729,16 @@ export default function BuntoRingSection() {
                 artRefs.current[idx] = el
               }}
               className="bunto-art"
-              style={{
-                backgroundImage: `url("${service.image}")`,
-                backgroundSize: '78%',
-                backgroundPosition: 'center',
-              }}
-            />
+            >
+              <img
+                src={service.image}
+                alt={service.title}
+                loading="eager"
+                decoding="async"
+                draggable={false}
+                style={{ width: '78%', height: '78%', objectFit: 'contain' }}
+              />
+            </div>
           </div>
         ))}
 

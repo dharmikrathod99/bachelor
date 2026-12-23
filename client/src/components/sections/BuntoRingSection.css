@@ -349,10 +349,9 @@
 .bunto-fly {
   position: absolute;
   inset: 0;
-  background-image: var(--sheet);
-  background-size: 500% 400%;
-  background-repeat: no-repeat;
-  filter: url(#clean);
+  display: flex;
+  align-items: center;
+  justify-content: center;
   pointer-events: none;
 }
 
